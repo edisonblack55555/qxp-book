@@ -5699,6 +5699,7 @@
             <div class="header-actions">
                 <button class="btn" id="nightModeBtn" onclick="toggleNightMode()">🌙 夜间模式</button>
                 <button class="btn" id="noImgModeBtn" onclick="toggleNoImgMode()">📝 无图模式</button>
+        <button class="btn" id="hiddenModeBtn" onclick="循环隐藏模式()" title="点击切换：不显示隐藏 → 全显示 → 只显示隐藏">不显示隐藏</button>
             </div>
         </div>
     </div>
@@ -6008,6 +6009,9 @@
         let effectData = {}; // 效果说明数据
         let effectsList = []; // 效果列表
         let effectViewMode = 'list'; // 'list' or 'grid'
+
+        // v11：隐藏卡显示模式：'hide' 不显示隐藏（默认） / 'all' 全显示 / 'only' 只显示隐藏
+        let 隐藏模式 = 'hide';
         let effectSearchKeyword = ''; // 效果说明搜索关键词（已确认）
         let effectSearchInput = ''; // 效果说明搜索输入框的值（未确认）
         let characterColumns = 5; // 人物卡牌列数
@@ -6030,11 +6034,35 @@
         let deckBuilderColumns = 6; // 卡组组建列数
         
         let awakenMap = new Map();
+
+        // v9：统一取觉醒数据（精灵类同 CardId，法术类 CardId±1 / 同名兜底）
+        function 取觉醒数据(card) {
+            if (!card) return undefined;
+            if (card.awakenData) return card.awakenData;
+            const kind = card.Kind;
+            const 是法术 = kind === '法术牌' || kind === '衍生法术';
+            const direct = awakenMap.get(card.CardId + '_' + kind);
+            if (direct && direct.Wake === 1) return direct;
+            for (const [, v] of awakenMap) {
+                if (v.Kind === kind && v.Name === card.Name) return v;
+            }
+            if (是法术) {
+                const 邻 = awakenMap.get((card.CardId + 1) + '_' + kind)
+                        || awakenMap.get((card.CardId - 1) + '_' + kind);
+                if (邻 && 邻.Wake === 1) return 邻;
+            }
+            return undefined;
+        }
         let availableTypes = []; // 可用属性列表
         
         // ==================== 数据初始化 ====================
         function initData() {
             console.log('开始初始化数据...');
+            
+            // v11：恢复隐藏卡显示模式（默认“不显示隐藏”）
+            try { 隐藏模式 = localStorage.getItem('hiddenCardMode') || 'hide'; } catch (e) { 隐藏模式 = 'hide'; }
+            if (['all', 'hide', 'only'].indexOf(隐藏模式) < 0) 隐藏模式 = 'hide';
+            刷新隐藏模式按钮();
             
             // 从localStorage读取保存的列数
             const savedColumns = localStorage.getItem('cardColumns');
@@ -6150,32 +6178,61 @@
             const baseCards = [];
             const typeSet = new Set();
             
+            // 注意：这里用“全量数据”做觉醒配对，隐藏卡的觉醒数据也要能查到，
+            // 真正的显隐过滤放在下面“放入展示列表”的地方（否则隐藏卡会显示“无觉醒数据”）
             for (const [key, card] of Object.entries(cardData)) {
                 if (card.Wake === 1) {
                     awakenCards.push({ ...card, id: key });
                 } else {
                     baseCards.push({ ...card, id: key });
-                    // 收集属性
-                    if (card.Type) {
-                        typeSet.add(card.Type);
-                    }
                 }
             }
             
             // 转换为可用属性列表
             availableTypes = Array.from(typeSet).sort((a, b) => a - b);
             
-            // 建立觉醒映射（使用 CardId + Kind 作为key，确保普通精灵匹配普通觉醒，衍生精灵匹配衍生觉醒）
+            // ===== v9：觉醒配对（法术类的觉醒是“另一张卡”，不能只靠 CardId） =====
+            // 精灵牌 / 衍生精灵：觉醒版是同 CardId、Wake=1
+            // 法术牌 / 衍生法术：觉醒版是另一张卡，CardId 相邻（如 20041 念力强化 → 20042 念力爆发），名字也不同
+            // 所以依次尝试：CardId+Kind → 同名+Kind → 法术类 CardId±1+Kind
+            const 种类= (k) => k === '法术牌' || k === '衍生法术';
+            const 唤醒键 = (id, kind) => id + '_' + kind;
+
             awakenCards.forEach(card => {
-                const key = card.CardId + '_' + card.Kind;
-                awakenMap.set(key, card);
+                const key = 唤醒键(card.CardId, card.Kind);
+                // 同 CardId 有多条觉醒时，保留第一条（其余靠其它策略兜底）
+                if (!awakenMap.has(key)) awakenMap.set(key, card);
+                card._wakeIndex = true;
             });
-            
+
+            const 同名觉醒 = new Map();
+            awakenCards.forEach(card => {
+                const key = card.Name + '_' + card.Kind;
+                if (!同名觉醒.has(key)) 同名觉醒.set(key, card);
+            });
+
             // 处理基础卡牌
             baseCards.forEach(card => {
-                const key = card.CardId + '_' + card.Kind;
-                card.awakenData = awakenMap.get(key);
+                let 觉醒 = awakenMap.get(唤醒键(card.CardId, card.Kind))
+                        || 同名觉醒.get(card.Name + '_' + card.Kind);
+
+                if (!觉醒 && 种类(card.Kind)) {
+                    // 法术类：觉醒版通常是 CardId+1（先找 +1，再找 -1 兜底）
+                    觉醒 = awakenMap.get(唤醒键(card.CardId + 1, card.Kind))
+                        || awakenMap.get(唤醒键(card.CardId - 1, card.Kind));
+                    // 排除“自己就是觉醒版”或多对一的情况
+                    if (觉醒 && 觉醒.Wake !== 1) 觉醒 = undefined;
+                }
+
+                card.awakenData = 觉醒;
+                if (觉醒 && 觉醒.baseCardId === undefined) 觉醒.baseCardId = card.CardId;
                 
+                // 显隐过滤（isUse=0 = 版本更新后被隐藏/下架的卡）——只影响“展示”
+                if (隐藏模式 === 'hide' && card.IsUse === 0) return;
+                if (隐藏模式 === 'only' && card.IsUse !== 0) return;
+
+                if (card.Type) typeSet.add(card.Type);
+
                 if (card.Kind === '精灵牌') {
                     cardsByKind.sprite.push(card);
                 } else if (card.Kind === '法术牌') {
@@ -6770,9 +6827,16 @@
             const seasonData = seasonsData[currentSeason] || {};
 
             // 收集所有规则并按 id 升序
-            const allRules = Object.keys(seasonData)
+            const 全部规则 = Object.keys(seasonData)
                 .sort((a, b) => parseInt(a) - parseInt(b))
                 .map(id => ({ id, ...seasonData[id] }));
+            // 赛季2 的“启用=0”条目视为已隐藏，同样受隐藏卡模式控制
+            const allRules = 全部规则.filter(r => {
+                const 已隐藏 = r['启用'] === 0;
+                if (隐藏模式 === 'hide') return !已隐藏;
+                if (隐藏模式 === 'only') return 已隐藏;
+                return true;
+            });
 
             // 筛选状态：season2FilterState = { qualities: [], types: [] }
             // qualities: 1=普通 / 2=稀有 / 3=传说
@@ -7862,9 +7926,16 @@
             }
             
             // 如果当前是觉醒版，切换为基础版；如果是基础版，切换为觉醒版
-            if (card.Wake === 1 && card.baseCardId) {
-                // 当前是觉醒版，查找基础版
-                const baseCard = cardsByKind.sprite.find(c => c.CardId === card.baseCardId);
+            if (card.Wake === 1) {
+                // v9：法术类觉醒是另一张卡，优先用 baseCardId / CardId-1 / 同名反查，且要跨全部种类找
+                const 全部基础 = ['sprite', 'spell', 'deriveSprite', 'deriveSpell']
+                    .flatMap(k => cardsByKind[k] || []);
+                const 找基础 = (判断) => 全部基础.find(判断);
+                const baseCard = (card.baseCardId !== undefined
+                        ? 找基础(c => c.CardId === card.baseCardId && c.Kind === card.Kind)
+                        : null)
+                    || 找基础(c => c.Kind === card.Kind && c.CardId === card.CardId - 1)
+                    || 找基础(c => c.Kind === card.Kind && c.Name === card.Name);
                 if (baseCard) {
                     selectCardForSlot(baseCard);
                     return;
@@ -8525,9 +8596,8 @@
             // 判断是否为法术牌
             const isSpell = card.Kind === '法术牌' || card.Kind === '衍生法术';
             
-            // 获取觉醒数据
-            const awakenKey = (card.CardId || card.id) + '_' + card.Kind;
-            const awakenData = awakenMap.get(awakenKey);
+            // 获取觉醒数据（v9：与图鉴一致，法术类走 CardId±1 兜底）
+            const awakenData = 取觉醒数据(card);
             
             // 将卡牌数据转换为字符串传递给弹窗函数
             const cardJsonStr = JSON.stringify(card).replace(/'/g, "\\'").replace(/"/g, '&quot;');
@@ -9369,6 +9439,32 @@
             
             // 重新渲染当前页面
             renderContent(currentCategory);
+        }
+        
+        // 隐藏卡显示模式：单个按钮循环切换 不显示隐藏 → 全显示 → 只显示隐藏
+        const 隐藏模式顺序 = ['hide', 'all', 'only'];
+        const 隐藏模式文案 = { hide: '不显示隐藏', all: '全显示', only: '只显示隐藏' };
+
+        function 循环隐藏模式() {
+            const i = 隐藏模式顺序.indexOf(隐藏模式);
+            设置隐藏模式(隐藏模式顺序[(i + 1) % 隐藏模式顺序.length]);
+        }
+
+        function 设置隐藏模式(模式) {
+            if (隐藏模式顺序.indexOf(模式) < 0) 模式 = 'hide';
+            隐藏模式 = 模式;
+            try { localStorage.setItem('hiddenCardMode', 模式); } catch (e) {}
+            刷新隐藏模式按钮();
+            processData();
+            updateStats();
+            renderContent(currentCategory);
+        }
+
+        function 刷新隐藏模式按钮() {
+            const btn = document.getElementById('hiddenModeBtn');
+            if (!btn) return;
+            btn.textContent = 隐藏模式文案[隐藏模式] || '不显示隐藏';
+            btn.classList.toggle('active', 隐藏模式 !== 'hide');
         }
         
         // 为所有img标签注入no-img-fallback文字（用于无图模式下显示替代文字）

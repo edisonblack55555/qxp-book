@@ -9,7 +9,9 @@ var Card_Data={
         "Effect": "己方每召唤一只草系精灵，获得+1生命值",
         "CardId": 1,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "2": {
         "Name": "巨型仙人掌",
@@ -21,7 +23,9 @@ var Card_Data={
         "Effect": "生长：获得+2攻击力",
         "CardId": 18,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "3": {
         "Name": "依依",
@@ -33,7 +37,9 @@ var Card_Data={
         "Effect": "入场：召唤一只2/2的依卡莱恩",
         "CardId": 83,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "4": {
         "Name": "小豆芽",
@@ -45,7 +51,9 @@ var Card_Data={
         "Effect": "出售时随机获得1张草系精灵牌",
         "CardId": 27,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "5": {
         "Name": "卡其沙",
@@ -57,7 +65,9 @@ var Card_Data={
         "Effect": "生长：获得+2生命值",
         "CardId": 212,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "6": {
         "Name": "蘑菇怪",
@@ -69,7 +79,9 @@ var Card_Data={
         "Effect": "攻击时造成和受到的伤害均提高50%",
         "CardId": 47,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "7": {
         "Name": "丽莎布布",
@@ -81,7 +93,9 @@ var Card_Data={
         "Effect": "强毒；己方每召唤一只草系精灵，永久获得+1/+2",
         "CardId": 303,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "8": {
         "Name": "三叶草",
@@ -93,7 +107,9 @@ var Card_Data={
         "Effect": "入场：使己方同排其他草系精灵获得+5生命值",
         "CardId": 3836,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "9": {
         "Name": "弗希斯",
@@ -105,7 +121,9 @@ var Card_Data={
         "Effect": "生长：己方随机3张草系精灵获得0/+2",
         "CardId": 1477,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "10": {
         "Name": "菜菜子",
@@ -117,7 +135,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方草系精灵，立刻触发其生长效果",
         "CardId": 3101,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "11": {
         "Name": "芙莉依儿",
@@ -129,7 +149,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方草系精灵，使其获得强毒",
         "CardId": 1199,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "12": {
         "Name": "草灵灵",
@@ -141,7 +163,9 @@ var Card_Data={
         "Effect": "入场：己方同列其他精灵为草系精灵时，招募1张草系精灵牌",
         "CardId": 2513,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "13": {
         "Name": "神·始祖灵兽",
@@ -153,7 +177,9 @@ var Card_Data={
         "Effect": "使用草系精灵牌后，使己方场上的草系精灵永久获得+1/+1",
         "CardId": 2662,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "14": {
         "Name": "神鹿仙灵",
@@ -165,7 +191,9 @@ var Card_Data={
         "Effect": "己方草系精灵触发强毒时，使己方草系精灵永久获得+1/+2",
         "CardId": 3077,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "15": {
         "Name": "加尔鲁特",
@@ -177,7 +205,9 @@ var Card_Data={
         "Effect": "生长：己方草系精灵获得+1/+1，己方场上每有1个生长效果额外获得+1/+1",
         "CardId": 4606,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "16": {
         "Name": "玛洛恩",
@@ -189,7 +219,9 @@ var Card_Data={
         "Effect": "自身在场时，己方草系精灵首次失去强毒时获得1次强毒",
         "CardId": 3534,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "17": {
         "Name": "哈德萨",
@@ -201,7 +233,9 @@ var Card_Data={
         "Effect": "己方草系精灵触发强毒时，永久获得+2/+2",
         "CardId": 739,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "18": {
         "Name": "逆天狂战",
@@ -213,7 +247,9 @@ var Card_Data={
         "Effect": "连击；生长：使己方随机2只草系精灵获得+3/+1",
         "CardId": 2092,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "19": {
         "Name": "魔灵仙女",
@@ -225,7 +261,9 @@ var Card_Data={
         "Effect": "自身属性提升时，使己方其他草系精灵获得+1/+1",
         "CardId": 2798,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "20": {
         "Name": "茉蕊儿",
@@ -237,7 +275,9 @@ var Card_Data={
         "Effect": "护盾，己方同排草系精灵触发强毒时，获得+5/+5和护盾",
         "CardId": 3322,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "21": {
         "Name": "伊优",
@@ -249,7 +289,9 @@ var Card_Data={
         "Effect": "攻击时获得+1/+1",
         "CardId": 4,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "22": {
         "Name": "贝尔",
@@ -261,7 +303,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内使商店中的水系精灵获得+1/+1",
         "CardId": 30,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "23": {
         "Name": "尼布",
@@ -273,7 +317,9 @@ var Card_Data={
         "Effect": "护盾",
         "CardId": 95,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "24": {
         "Name": "布鲁",
@@ -285,7 +331,9 @@ var Card_Data={
         "Effect": "入场：随机获得1张等级1的水系精灵牌",
         "CardId": 108,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "25": {
         "Name": "水晶鸭",
@@ -297,7 +345,9 @@ var Card_Data={
         "Effect": "出售时获得1张1/2的果冻鸭",
         "CardId": 76,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "26": {
         "Name": "卡西露",
@@ -309,7 +359,9 @@ var Card_Data={
         "Effect": "出售时使己方随机1只水系精灵获得+2/+2",
         "CardId": 786,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "27": {
         "Name": "凡利迪",
@@ -321,7 +373,9 @@ var Card_Data={
         "Effect": "入场：获得1次免费的刷新",
         "CardId": 3069,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "28": {
         "Name": "鲁斯王",
@@ -333,7 +387,9 @@ var Card_Data={
         "Effect": "连击；攻击时永久获得+1/+1",
         "CardId": 306,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "29": {
         "Name": "巴伯洛",
@@ -345,7 +401,9 @@ var Card_Data={
         "Effect": "出售时，在本局游戏内使商店中的精灵获得+2/+2",
         "CardId": 976,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "30": {
         "Name": "钢牙鲨",
@@ -357,7 +415,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，随机移除商店中1只水系精灵并获得其属性值的一半",
         "CardId": 34,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "31": {
         "Name": "布鲁卡卡",
@@ -369,7 +429,9 @@ var Card_Data={
         "Effect": "入场：随机获得1张水系精灵牌",
         "CardId": 1297,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "32": {
         "Name": "纳卡洛哈",
@@ -381,7 +443,9 @@ var Card_Data={
         "Effect": "出售时使己方场上的水系精灵永久获得+1/+1，每次生效时下次出售获得的属性值提升（提升次数：{0}）",
         "CardId": 2271,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "33": {
         "Name": "神·鱼龙王",
@@ -393,7 +457,9 @@ var Card_Data={
         "Effect": "使用水系精灵牌后，使商店中的水系精灵牌在本局游戏中获得+1/+1",
         "CardId": 2485,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "34": {
         "Name": "镇魂约凡撒",
@@ -405,7 +471,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内使商店中的水系精灵获得+4/+4",
         "CardId": 4752,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "35": {
         "Name": "海神·波塞冬",
@@ -417,7 +485,9 @@ var Card_Data={
         "Effect": "连击；击败目标后，对随机1只相邻的对方精灵造成超过目标生命值的伤害；每次出售水系精灵时，根据其等级提高之后战斗阶段造成的攻击伤害（伤害增加：{0}）",
         "CardId": 2993,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "36": {
         "Name": "苍魂·青龙",
@@ -429,7 +499,9 @@ var Card_Data={
         "Effect": "嘲讽；入场，阵亡：随机获得1张水系精灵牌",
         "CardId": 2545,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "37": {
         "Name": "宝贝鲤",
@@ -441,7 +513,9 @@ var Card_Data={
         "Effect": "己方水系精灵入场效果触发时，计数+1，计数累计到20次时，获得一张普通状态的神·鱼龙王（当前计数：{0}）",
         "CardId": 346,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "38": {
         "Name": "奥特克伯",
@@ -453,7 +527,9 @@ var Card_Data={
         "Effect": "嘲讽，出售水系精灵牌时永久获得+1/+1",
         "CardId": 2171,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "39": {
         "Name": "瀚海界王",
@@ -465,7 +541,9 @@ var Card_Data={
         "Effect": "入场：刷新1次商店，将商店最左侧的1张精灵牌变为商店等级+1的水属性精灵牌",
         "CardId": 2983,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "40": {
         "Name": "沧岚",
@@ -477,7 +555,9 @@ var Card_Data={
         "Effect": "攻击时对对方所有精灵造成1点伤害，使用水系精灵牌后伤害+1，若攻击时己方没有其他精灵，伤害提升效果翻倍（增伤次数：{0}）",
         "CardId": 3105,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "41": {
         "Name": "小火猴",
@@ -489,7 +569,9 @@ var Card_Data={
         "Effect": "己方火系精灵阵亡时，对随机对方精灵造成1点伤害",
         "CardId": 7,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "42": {
         "Name": "巴多",
@@ -501,7 +583,9 @@ var Card_Data={
         "Effect": "使用火系精灵牌后，对己方赛尔造成1点伤害并获得+2/+1",
         "CardId": 133,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "43": {
         "Name": "火晶兽",
@@ -513,7 +597,9 @@ var Card_Data={
         "Effect": "阵亡：随机召唤1只等级2及以下的火系精灵",
         "CardId": 208,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "44": {
         "Name": "贝尔鲁斯",
@@ -525,7 +611,9 @@ var Card_Data={
         "Effect": "阵亡：召唤两只1/1的火炎贝",
         "CardId": 40,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "45": {
         "Name": "迪尔克",
@@ -537,7 +625,9 @@ var Card_Data={
         "Effect": "商店阶段己方赛尔受到伤害后，回溯受到的伤害值，获得+1生命值",
         "CardId": 90,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "46": {
         "Name": "吉尔",
@@ -549,7 +639,9 @@ var Card_Data={
         "Effect": "己方火系精灵阵亡时，永久获得+1/+2",
         "CardId": 35,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "47": {
         "Name": "里奥斯",
@@ -561,7 +653,9 @@ var Card_Data={
         "Effect": "刷新商店的消耗不为0时，消耗的金币改为生命值（本阶段剩余：{0}）",
         "CardId": 42,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "48": {
         "Name": "魔焰猩猩",
@@ -573,7 +667,9 @@ var Card_Data={
         "Effect": "己方火系精灵阵亡时，对随机对方精灵造成3点伤害",
         "CardId": 309,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "49": {
         "Name": "克莱芬",
@@ -585,7 +681,9 @@ var Card_Data={
         "Effect": "受到伤害时，召唤一只2/2的克迪",
         "CardId": 855,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "50": {
         "Name": "吉米丽娅",
@@ -597,7 +695,9 @@ var Card_Data={
         "Effect": "己方其他火系精灵造成伤害后，永久获得+1/+2",
         "CardId": 599,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "51": {
         "Name": "霍伊特",
@@ -609,7 +709,9 @@ var Card_Data={
         "Effect": "入场：招募1张火系精灵牌，对己方赛尔造成等同于其等级的伤害",
         "CardId": 1979,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "52": {
         "Name": "地狱兽",
@@ -621,7 +723,9 @@ var Card_Data={
         "Effect": "己方火系精灵阵亡时，使随机2只己方精灵永久获得+2/+2",
         "CardId": 2325,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "53": {
         "Name": "血魔·泰沃西",
@@ -633,7 +737,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内使商店中等级3及以下的精灵获得+3/+3",
         "CardId": 3120,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "54": {
         "Name": "神·炎魔",
@@ -645,7 +751,9 @@ var Card_Data={
         "Effect": "商店阶段己方赛尔受到伤害后，回溯受到的伤害值，并使商店中的火系精灵牌在本回合获得+3/+3",
         "CardId": 2464,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "55": {
         "Name": "潘克多斯",
@@ -657,7 +765,9 @@ var Card_Data={
         "Effect": "己方其他火系精灵造成伤害后，使其他己方精灵获得+1/+1",
         "CardId": 4344,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "56": {
         "Name": "炽凰·朱雀",
@@ -669,7 +779,9 @@ var Card_Data={
         "Effect": "攻击前对随机3只对方精灵造成己方场上火系精灵数量的伤害；阵亡：召唤0/5的炽凰之源",
         "CardId": 2676,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "57": {
         "Name": "赤西西比",
@@ -681,7 +793,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内使商店中的精灵获得+2/+2",
         "CardId": 337,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "58": {
         "Name": "贝尼米",
@@ -693,7 +807,9 @@ var Card_Data={
         "Effect": "嘲讽；阵亡：召唤3只1/2且具有嘲讽的贝尼",
         "CardId": 2364,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "59": {
         "Name": "赫尔托罗克",
@@ -705,7 +821,9 @@ var Card_Data={
         "Effect": "入场：根据己方赛尔已损失的生命值获得属性值",
         "CardId": 2584,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "60": {
         "Name": "艾恩斯",
@@ -717,7 +835,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，每有1只商店中的精灵被移除，己方火系精灵永久获得+2/+3；当回合每刷新2次商店，最左侧精灵必为火系精灵（距离触发：{0}）",
         "CardId": 2739,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "61": {
         "Name": "比比鼠",
@@ -729,7 +849,9 @@ var Card_Data={
         "Effect": "入场：使己方同列其他精灵获得+1/+2",
         "CardId": 13,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "62": {
         "Name": "古斯",
@@ -741,7 +863,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，使己方同列其他精灵永久获得+1/+1",
         "CardId": 4710,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "63": {
         "Name": "吉尼亚斯",
@@ -753,7 +877,9 @@ var Card_Data={
         "Effect": "战斗阶段开始时，随机使1只相邻的精灵获得+1/+1",
         "CardId": 147,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "64": {
         "Name": "罗奇",
@@ -765,7 +891,9 @@ var Card_Data={
         "Effect": "攻击前使随机1只己方电系精灵获得+1/+2，若自身处于电力充能状态则属性值提升变为+2/+4并永久保留",
         "CardId": 43,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "65": {
         "Name": "利利",
@@ -777,7 +905,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，若自身与电系精灵相邻则永久获得+3/+3",
         "CardId": 19,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "66": {
         "Name": "泰瑞",
@@ -789,7 +919,9 @@ var Card_Data={
         "Effect": "攻击时若自身与电系精灵相邻则使自身和相邻的电系精灵获得+2/+2",
         "CardId": 403,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "67": {
         "Name": "卡尔加斯",
@@ -801,7 +933,9 @@ var Card_Data={
         "Effect": "攻击前，若自身处于电力充能状态，自身攻击值翻倍",
         "CardId": 99,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "68": {
         "Name": "艾丝柏",
@@ -813,7 +947,9 @@ var Card_Data={
         "Effect": "入场：入场后若自身与电系精灵相邻则获得1张电力充能",
         "CardId": 361,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "69": {
         "Name": "格斯克",
@@ -825,7 +961,9 @@ var Card_Data={
         "Effect": "战斗开始时，若自身处于电力充能状态，则对随机1个目标造成3点伤害，重复2次",
         "CardId": 1608,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "70": {
         "Name": "伊森特",
@@ -837,7 +975,9 @@ var Card_Data={
         "Effect": "攻击时若自身与电系精灵相邻，永久获得+2攻击值；阵亡：使相邻的电系精灵获得自身攻击值",
         "CardId": 2265,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "71": {
         "Name": "雷霆虎卫",
@@ -849,7 +989,9 @@ var Card_Data={
         "Effect": "相邻的电系精灵受到攻击后使其获得护盾（剩余次数：{0}）",
         "CardId": 2555,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "72": {
         "Name": "巴里修斯",
@@ -861,7 +1003,9 @@ var Card_Data={
         "Effect": "护盾；自身失去护盾时获得1张电力充能",
         "CardId": 1212,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "73": {
         "Name": "银月狼王",
@@ -873,7 +1017,9 @@ var Card_Data={
         "Effect": "攻击时使己方同排电系精灵永久获得+1/+1，并获得1张电力充能",
         "CardId": 3171,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "74": {
         "Name": "极天斗皇",
@@ -885,7 +1031,9 @@ var Card_Data={
         "Effect": "嘲讽；相邻的电系精灵攻击后，永久获得+4/+4",
         "CardId": 2906,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "75": {
         "Name": "天尊·白虎",
@@ -897,7 +1045,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，己方场上每有一只其他电系精灵，永久获得+3/+3",
         "CardId": 2581,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "76": {
         "Name": "守护者·艾里克",
@@ -909,7 +1059,9 @@ var Card_Data={
         "Effect": "进入手牌的电力充能改为立刻使用；每次使用电力充能时自身永久获得+3/+3",
         "CardId": 3705,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "77": {
         "Name": "雷灵狮",
@@ -921,7 +1073,9 @@ var Card_Data={
         "Effect": "战斗开始时，若相邻精灵均为电系，则获得1张电力充能",
         "CardId": 2202,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "78": {
         "Name": "食雷兽",
@@ -933,7 +1087,9 @@ var Card_Data={
         "Effect": "入场：若己方同列精灵为电系精灵，则招募2张电系精灵牌，并将同列电系精灵移除",
         "CardId": 2942,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "79": {
         "Name": "赫尔卡",
@@ -945,7 +1101,9 @@ var Card_Data={
         "Effect": "与自身相邻的精灵均被视为电系精灵",
         "CardId": 2824,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "80": {
         "Name": "格劳瑞",
@@ -957,7 +1115,9 @@ var Card_Data={
         "Effect": "战斗开始时，若相邻精灵均为电系，则获得护盾，且本回合战斗时额外进行1次攻击；攻击时若己方同列其他精灵为电系精灵则对攻击目标同列的对方精灵造成等同于自身攻击值的伤害",
         "CardId": 3150,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "81": {
         "Name": "丁格",
@@ -969,7 +1129,9 @@ var Card_Data={
         "Effect": "阵亡：召唤随机1只等级1的精灵",
         "CardId": 105,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "82": {
         "Name": "晶岩兽",
@@ -981,7 +1143,9 @@ var Card_Data={
         "Effect": "己方地面系精灵阵亡时，永久获得+1攻击值",
         "CardId": 203,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "83": {
         "Name": "寄宿岩",
@@ -993,7 +1157,9 @@ var Card_Data={
         "Effect": "无法攻击",
         "CardId": 376,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "84": {
         "Name": "纳多雷",
@@ -1005,7 +1171,9 @@ var Card_Data={
         "Effect": "嘲讽；无法攻击",
         "CardId": 88,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "85": {
         "Name": "格林",
@@ -1017,7 +1185,9 @@ var Card_Data={
         "Effect": "每有一只己方精灵触发阵亡效果，获得+1/+1",
         "CardId": 62,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "86": {
         "Name": "米洛尼",
@@ -1029,7 +1199,9 @@ var Card_Data={
         "Effect": "阵亡：对随机对方精灵造成5点伤害",
         "CardId": 236,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "87": {
         "Name": "鲁加斯",
@@ -1041,7 +1213,9 @@ var Card_Data={
         "Effect": "每有一只己方精灵触发阵亡效果，对随机1只对方精灵造成4点伤害",
         "CardId": 55,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "88": {
         "Name": "卡斯达克",
@@ -1053,7 +1227,9 @@ var Card_Data={
         "Effect": "每有一只己方精灵触发阵亡效果，永久获得+1/+2",
         "CardId": 180,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "89": {
         "Name": "塔奇拉顿",
@@ -1065,7 +1241,9 @@ var Card_Data={
         "Effect": "无法攻击；受到攻击时升级商店金币数量-1",
         "CardId": 58,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "90": {
         "Name": "迪符特",
@@ -1077,7 +1255,9 @@ var Card_Data={
         "Effect": "无法攻击；己方其他精灵攻击后，对随机2只对方精灵造成2点伤害",
         "CardId": 804,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "91": {
         "Name": "德拉蒙德",
@@ -1089,7 +1269,9 @@ var Card_Data={
         "Effect": "嘲讽，无法攻击；受到攻击前永久获得+2/+2",
         "CardId": 4047,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "92": {
         "Name": "格鲁斯特",
@@ -1101,7 +1283,9 @@ var Card_Data={
         "Effect": "每有一只己方精灵触发阵亡效果，使己方同列地面系精灵永久获得+2/+2",
         "CardId": 1346,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "93": {
         "Name": "纳瓦雷多",
@@ -1113,7 +1297,9 @@ var Card_Data={
         "Effect": "嘲讽；无法攻击，受到攻击后对攻击自身的精灵造成2点伤害，每次触发或受到对手攻击并使对手阵亡时伤害永久增加1点（增伤次数：{0}）",
         "CardId": 2865,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "94": {
         "Name": "萨瑞罗斯",
@@ -1125,7 +1311,9 @@ var Card_Data={
         "Effect": "无法攻击，受到攻击后使己方地面系精灵永久获得+2/+2",
         "CardId": 2856,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "95": {
         "Name": "震天·猛虎王",
@@ -1137,7 +1325,9 @@ var Card_Data={
         "Effect": "攻击时对攻击目标左右相邻的对方精灵造成等同于自身攻击值的伤害；攻击前使己方拥有无法攻击效果的精灵永久获得+3/+3",
         "CardId": 2563,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "96": {
         "Name": "北冥·玄武",
@@ -1149,7 +1339,9 @@ var Card_Data={
         "Effect": "阵亡：触发除自身同名卡外己方精灵阵亡效果",
         "CardId": 3010,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "97": {
         "Name": "卡拉尼",
@@ -1161,7 +1353,9 @@ var Card_Data={
         "Effect": "阵亡：使己方地面系精灵获得+2/+2",
         "CardId": 654,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "98": {
         "Name": "地葬界王",
@@ -1173,7 +1367,9 @@ var Card_Data={
         "Effect": "阵亡：随机召唤除自身外，具有阵亡效果的2只地面系精灵，召唤时同名的精灵最多召唤1只，使其具有原始属性",
         "CardId": 2991,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "99": {
         "Name": "莱茵哈特",
@@ -1185,7 +1381,9 @@ var Card_Data={
         "Effect": "己方地面系精灵攻击时，使其触发自身的阵亡效果；每有一只己方精灵触发阵亡效果，永久获得+2/+2",
         "CardId": 3174,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "100": {
         "Name": "擎天力神·海拉克斯",
@@ -1197,7 +1395,9 @@ var Card_Data={
         "Effect": "己方无法攻击的精灵受到攻击时，自身和该精灵永久获得+5/+5",
         "CardId": 3505,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "101": {
         "Name": "皮皮",
@@ -1209,7 +1409,9 @@ var Card_Data={
         "Effect": "护盾",
         "CardId": 10,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "102": {
         "Name": "毛毛",
@@ -1221,7 +1423,9 @@ var Card_Data={
         "Effect": "战斗开始时立刻发动1次攻击",
         "CardId": 22,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "103": {
         "Name": "哈尔浮",
@@ -1233,7 +1437,9 @@ var Card_Data={
         "Effect": "连击",
         "CardId": 26,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "104": {
         "Name": "浮空苗",
@@ -1245,7 +1451,9 @@ var Card_Data={
         "Effect": "入场：获得1张空气动力学",
         "CardId": 249,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "105": {
         "Name": "灵翼蜂",
@@ -1257,7 +1465,9 @@ var Card_Data={
         "Effect": "战斗开始时立刻发动1次攻击，攻击时获得+2攻击值，攻击后排精灵时额外获得+2生命值",
         "CardId": 155,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "106": {
         "Name": "贝迪",
@@ -1269,7 +1479,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方飞行系精灵，使其获得连击和+1/+1",
         "CardId": 2588,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "107": {
         "Name": "乌力朴",
@@ -1281,7 +1493,9 @@ var Card_Data={
         "Effect": "连击；阵亡：使己方攻击值最高的飞行系精灵获得护盾",
         "CardId": 268,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "108": {
         "Name": "巨镰鸟",
@@ -1293,7 +1507,9 @@ var Card_Data={
         "Effect": "攻击时对攻击目标同列的精灵造成等同于自身攻击值的伤害",
         "CardId": 345,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "109": {
         "Name": "提亚斯",
@@ -1305,7 +1521,9 @@ var Card_Data={
         "Effect": "入场：使己方等级最高的2只精灵获得+3/+1",
         "CardId": 69,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "110": {
         "Name": "克鲁斯",
@@ -1317,7 +1535,9 @@ var Card_Data={
         "Effect": "相邻己方飞行系精灵攻击后使其获得护盾（本阶段剩余：{0}）",
         "CardId": 1521,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "111": {
         "Name": "托鲁克",
@@ -1329,7 +1549,9 @@ var Card_Data={
         "Effect": "战斗开始时对生命值最低的对方精灵发起1次攻击，攻击后排精灵时获得+4/+2",
         "CardId": 865,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "112": {
         "Name": "阿哆啦",
@@ -1341,7 +1563,9 @@ var Card_Data={
         "Effect": "己方飞行系精灵攻击前，使其永久获得+2/+1",
         "CardId": 584,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "113": {
         "Name": "贝迪恩斯",
@@ -1353,7 +1577,9 @@ var Card_Data={
         "Effect": "入场：使己方所有飞行系精灵获得+1/+1，己方每有一种等级不同的精灵重复1次",
         "CardId": 2609,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "114": {
         "Name": "托鲁克尔",
@@ -1365,7 +1591,9 @@ var Card_Data={
         "Effect": "战斗开始时对生命值最低的对方精灵发起1次攻击，发起的攻击击败对方精灵时获得护盾并永久保留本回合战斗获得的属性值；攻击后排精灵时获得+4/+4",
         "CardId": 2861,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "115": {
         "Name": "净天云神",
@@ -1377,7 +1605,9 @@ var Card_Data={
         "Effect": "己方精灵的连击效果触发2次，连击触发时使其永久获得+1/+1",
         "CardId": 2585,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "116": {
         "Name": "千夜死神",
@@ -1389,7 +1619,9 @@ var Card_Data={
         "Effect": "己方每有1种不同等级的精灵，自身额外发动1次攻击；攻击前，对攻击目标同排的精灵造成3点伤害",
         "CardId": 2999,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "117": {
         "Name": "风翼飞镰",
@@ -1401,7 +1633,9 @@ var Card_Data={
         "Effect": "战斗开始时，若己方精灵此时发动攻击，随机获得1张飞行系精灵牌，并使场上的飞行系精灵获得+2/+2",
         "CardId": 3234,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "118": {
         "Name": "安吉拉",
@@ -1413,7 +1647,9 @@ var Card_Data={
         "Effect": "入场：选择商店中1张飞行系精灵牌，获得该卡牌并使其获得连击效果",
         "CardId": 819,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "119": {
         "Name": "天玄界王",
@@ -1425,7 +1661,9 @@ var Card_Data={
         "Effect": "战斗开始时，使己方攻击值最高的飞行系精灵获得连击和护盾；战斗开始时立刻发动1次攻击",
         "CardId": 2976,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "120": {
         "Name": "凡尔斯",
@@ -1437,7 +1675,9 @@ var Card_Data={
         "Effect": "连击；战斗开始时立刻发动1次攻击；攻击时己方本场战斗每阵亡1只飞行系精灵，永久获得+5/+5",
         "CardId": 2988,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "121": {
         "Name": "西塔",
@@ -1449,7 +1689,9 @@ var Card_Data={
         "Effect": "护盾，阵亡：召唤1只1/1的奇塔",
         "CardId": 59,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "122": {
         "Name": "奇塔",
@@ -1461,7 +1703,9 @@ var Card_Data={
         "Effect": "入场：获得2张核心升级",
         "CardId": 102,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "123": {
         "Name": "赫卡特",
@@ -1473,7 +1717,9 @@ var Card_Data={
         "Effect": "嘲讽，护盾",
         "CardId": 144,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "124": {
         "Name": "卡尔特",
@@ -1485,7 +1731,9 @@ var Card_Data={
         "Effect": "吸附",
         "CardId": 101,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "125": {
         "Name": "帕尔西丝",
@@ -1497,7 +1745,9 @@ var Card_Data={
         "Effect": "己方精灵失去护盾后，获得1张核心升级",
         "CardId": 82,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "126": {
         "Name": "SRX",
@@ -1509,7 +1759,9 @@ var Card_Data={
         "Effect": "阵亡：获得1张导力能量",
         "CardId": 202,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "127": {
         "Name": "佩罗姆",
@@ -1521,7 +1773,9 @@ var Card_Data={
         "Effect": "护盾，战斗阶段中每召唤一个机械系精灵时，永久获得+2攻击值和护盾",
         "CardId": 1055,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "128": {
         "Name": "卡希尔",
@@ -1533,7 +1787,9 @@ var Card_Data={
         "Effect": "吸附，护盾，嘲讽",
         "CardId": 2126,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "129": {
         "Name": "卡尔玛",
@@ -1545,7 +1801,9 @@ var Card_Data={
         "Effect": "吸附，阵亡：召唤三只1/1的卡玛",
         "CardId": 2058,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "130": {
         "Name": "费约克",
@@ -1557,7 +1815,9 @@ var Card_Data={
         "Effect": "嘲讽，阵亡：获得1张能量聚集",
         "CardId": 1548,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "131": {
         "Name": "攻击型TOH",
@@ -1569,7 +1829,9 @@ var Card_Data={
         "Effect": "护盾，己方精灵失去护盾后永久获得+2/+2",
         "CardId": 2601,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "132": {
         "Name": "奥古斯特",
@@ -1581,7 +1843,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内己方核心升级使机械系精灵额外获得+1/+1",
         "CardId": 2819,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "133": {
         "Name": "卡多奇",
@@ -1593,7 +1857,9 @@ var Card_Data={
         "Effect": "护盾；商店阶段结束时随机获得1张价格为1的商店法术牌",
         "CardId": 2989,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "134": {
         "Name": "鲁比豪克",
@@ -1605,7 +1871,9 @@ var Card_Data={
         "Effect": "吸附；使用商店法术牌时，若目标为己方精灵则使其额外获得+1/+1",
         "CardId": 2705,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "135": {
         "Name": "赛伯斯塔",
@@ -1617,7 +1885,9 @@ var Card_Data={
         "Effect": "护盾；从己方手牌中使用的核心升级对自身生效时，使己方同排机械系精灵生效1次核心升级的效果",
         "CardId": 2866,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "136": {
         "Name": "兰斯洛特",
@@ -1629,7 +1899,9 @@ var Card_Data={
         "Effect": "从己方手牌中使用核心升级时，使目标生效2次核心升级的效果",
         "CardId": 2736,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "137": {
         "Name": "幻境界王",
@@ -1641,7 +1913,9 @@ var Card_Data={
         "Effect": "每次核心升级对精灵生效时，获得+1/+1",
         "CardId": 3026,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "138": {
         "Name": "赫尔卡长老",
@@ -1653,7 +1927,9 @@ var Card_Data={
         "Effect": "本局游戏内的战斗阶段中每召唤一只机械系精灵时，永久获得+5/+5",
         "CardId": 4716,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "139": {
         "Name": "古代巨型机器人",
@@ -1665,7 +1941,9 @@ var Card_Data={
         "Effect": "攻击前获得护盾，若已存在护盾，则永久获得+5/+5",
         "CardId": 4714,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "140": {
         "Name": "马尔修斯",
@@ -1677,7 +1955,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，使己方同排机械系精灵各生效1次核心升级的效果；自身每有一个关键词，重复一次该效果",
         "CardId": 3393,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "141": {
         "Name": "奈落",
@@ -1689,7 +1969,9 @@ var Card_Data={
         "Effect": "己方其他龙系精灵牌发起攻击时，对随机对方精灵造成2点伤害",
         "CardId": 515,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "142": {
         "Name": "米奈",
@@ -1701,7 +1983,9 @@ var Card_Data={
         "Effect": "战斗开始时，若自身攻击值高于5则获得护盾",
         "CardId": 469,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "143": {
         "Name": "奈加恩",
@@ -1713,7 +1997,9 @@ var Card_Data={
         "Effect": "入场：随机使己方1只龙系精灵获得+1/+2",
         "CardId": 518,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "144": {
         "Name": "卡拉巨龙",
@@ -1725,7 +2011,9 @@ var Card_Data={
         "Effect": "出售自身时，额外获得2枚金币",
         "CardId": 626,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "145": {
         "Name": "贪食龙",
@@ -1737,7 +2025,9 @@ var Card_Data={
         "Effect": "攻击时获得+2/+2",
         "CardId": 577,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "146": {
         "Name": "乌鲁卡",
@@ -1749,7 +2039,9 @@ var Card_Data={
         "Effect": "战斗开始时，使己方最靠前的龙系精灵获得+2/+2和护盾",
         "CardId": 415,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "147": {
         "Name": "艾妮",
@@ -1761,7 +2053,9 @@ var Card_Data={
         "Effect": "攻击时使随机一只己方其他龙系精灵永久获得+2/+2",
         "CardId": 2458,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "148": {
         "Name": "铁牙",
@@ -1773,7 +2067,9 @@ var Card_Data={
         "Effect": "战斗开始时，使相邻龙系精灵获得+2/+4",
         "CardId": 2529,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "149": {
         "Name": "嘉古",
@@ -1785,7 +2081,9 @@ var Card_Data={
         "Effect": "入场，阵亡：获得1张金币卡",
         "CardId": 2446,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "150": {
         "Name": "仙女龙",
@@ -1797,7 +2095,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，随机获得1张商店法术牌",
         "CardId": 2973,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "151": {
         "Name": "泰古拉",
@@ -1809,7 +2109,9 @@ var Card_Data={
         "Effect": "商店阶段中每消耗3枚金币，获得+2/+2（距离触发：{0}）",
         "CardId": 1635,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "152": {
         "Name": "圣者炎龙",
@@ -1821,7 +2123,9 @@ var Card_Data={
         "Effect": "入场：己方龙系精灵数量达到3只时，招募1张龙系精灵牌",
         "CardId": 1567,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "153": {
         "Name": "哈肯萨",
@@ -1833,7 +2137,9 @@ var Card_Data={
         "Effect": "受到伤害后，使己方龙系精灵获得+2/+2",
         "CardId": 1989,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "154": {
         "Name": "魔龙·加洛斯格",
@@ -1845,7 +2151,9 @@ var Card_Data={
         "Effect": "护盾；攻击前，使己方精灵永久获得+2/+2，龙系额外获得+2/+2，拥有护盾效果额外获得+2/+2",
         "CardId": 3126,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "155": {
         "Name": "龙魂·塔克林",
@@ -1857,7 +2165,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，己方每有一只龙系精灵，获得+2/+2",
         "CardId": 2535,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "156": {
         "Name": "龙魂·塞维尔",
@@ -1869,7 +2179,9 @@ var Card_Data={
         "Effect": "商店阶段中每消耗5枚金币，使己方其他龙系精灵获得+1/+2（距离触发：{0}）",
         "CardId": 2547,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "157": {
         "Name": "龙魂·塔西亚",
@@ -1881,7 +2193,9 @@ var Card_Data={
         "Effect": "每次使用龙系精灵牌时，获得1枚金币，每次商店阶段最多获得15枚（本阶段剩余：{0}）",
         "CardId": 2543,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "158": {
         "Name": "帝龙圣尊",
@@ -1893,7 +2207,9 @@ var Card_Data={
         "Effect": "每消耗15枚金币，随机获得1张龙系精灵牌（距离触发：{0}）",
         "CardId": 2800,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "159": {
         "Name": "龙神·哈克萨斯",
@@ -1905,7 +2221,9 @@ var Card_Data={
         "Effect": "己方每次触发入场效果时，使己方所有龙系精灵获得+1/+2",
         "CardId": 2546,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "160": {
         "Name": "乔特鲁德",
@@ -1917,7 +2235,9 @@ var Card_Data={
         "Effect": "己方龙系精灵的战斗开始时触发的效果触发2次",
         "CardId": 3036,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "161": {
         "Name": "克多尔",
@@ -1929,7 +2249,9 @@ var Card_Data={
         "Effect": "战斗开始时，对对方前排精灵中生命值最高的精灵造成5点伤害",
         "CardId": 753,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "162": {
         "Name": "锌克",
@@ -1941,7 +2263,9 @@ var Card_Data={
         "Effect": "阵亡：使己方同排其他精灵获得+2/+2",
         "CardId": 4428,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "163": {
         "Name": "招财喵",
@@ -1953,7 +2277,9 @@ var Card_Data={
         "Effect": "入场：使己方每个系别的各一只精灵获得+2/+2",
         "CardId": 2162,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "164": {
         "Name": "柯莫尼",
@@ -1965,7 +2291,9 @@ var Card_Data={
         "Effect": "嘲讽；阵亡：对全场所有精灵造成1点伤害",
         "CardId": 3603,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "165": {
         "Name": "科纳什",
@@ -1977,7 +2305,9 @@ var Card_Data={
         "Effect": "阵亡：使随机2只己方精灵获得护盾",
         "CardId": 2961,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "166": {
         "Name": "艾斯菲亚",
@@ -1989,7 +2319,9 @@ var Card_Data={
         "Effect": "在手牌中时，每回合会随机变为1张其他不限等级的精灵牌，同时在手牌中时不参与任何觉醒",
         "CardId": 79,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "167": {
         "Name": "财小爷",
@@ -2001,7 +2333,9 @@ var Card_Data={
         "Effect": "入场：使己方每个系别的各一只精灵获得+3/+3",
         "CardId": 3306,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "168": {
         "Name": "悲鸣神护",
@@ -2013,7 +2347,9 @@ var Card_Data={
         "Effect": "阵亡：对敌方对位精灵造成致死攻击溢出部分一半的伤害",
         "CardId": 3059,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "169": {
         "Name": "上古游侠",
@@ -2025,7 +2361,9 @@ var Card_Data={
         "Effect": "连击，攻击时移除攻击目标的嘲讽和护盾效果",
         "CardId": 2811,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "170": {
         "Name": "梦魇塔奇拉顿",
@@ -2037,7 +2375,9 @@ var Card_Data={
         "Effect": "攻击时触发1次己方位置最靠前的阵亡效果，自身的阵亡效果除外",
         "CardId": 4756,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "171": {
         "Name": "圣能·永恒",
@@ -2049,7 +2389,9 @@ var Card_Data={
         "Effect": "永久保留战斗阶段获得的属性和关键词效果",
         "CardId": 2884,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "172": {
         "Name": "财多多",
@@ -2061,7 +2403,9 @@ var Card_Data={
         "Effect": "入场：使己方每个系别的各一只精灵获得+4/+4",
         "CardId": 3314,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "173": {
         "Name": "皮神",
@@ -2073,7 +2417,9 @@ var Card_Data={
         "Effect": "自身在场时，己方入场效果触发2次",
         "CardId": 4731,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "174": {
         "Name": "堕落泰坦",
@@ -2085,7 +2431,9 @@ var Card_Data={
         "Effect": "自身在场时，己方阵亡效果额外触发1次",
         "CardId": 3532,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "175": {
         "Name": "玄元风神",
@@ -2097,7 +2445,9 @@ var Card_Data={
         "Effect": "使用法术牌时，使己方每个系别的各一只精灵获得+2/+2",
         "CardId": 2680,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "176": {
         "Name": "查梅洛尼达",
@@ -2109,7 +2459,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方精灵，下回合商店阶段开始时变形为该精灵的普通原始复制",
         "CardId": 4167,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "177": {
         "Name": "金榜灵童",
@@ -2121,7 +2473,9 @@ var Card_Data={
         "Effect": "入场：招募1张商店法术牌",
         "CardId": 3589,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "178": {
         "Name": "天火麒麟",
@@ -2133,7 +2487,9 @@ var Card_Data={
         "Effect": "免疫除攻击伤害之外的所有伤害；战斗阶段开始时从对方对位精灵的嘲讽，连击，护盾，强毒效果中吸取至多2个，每吸取一个永久获得+8/+8",
         "CardId": 3310,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "179": {
         "Name": "斯摩亚蒂斯",
@@ -2145,7 +2501,9 @@ var Card_Data={
         "Effect": "入场：随机获得1张等级5的精灵牌",
         "CardId": 3518,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "180": {
         "Name": "赛尔号机甲形态",
@@ -2157,7 +2515,9 @@ var Card_Data={
         "Effect": "被视为拥有所有系别，入场：己方每存在一种系别不同的精灵，在嘲讽、连击、护盾、强毒和+2/+2中选择1次",
         "CardId": 10001,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "181": {
         "Name": "哈德罗卡",
@@ -2169,7 +2529,9 @@ var Card_Data={
         "Effect": "强毒",
         "CardId": 1428,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "182": {
         "Name": "启明兽",
@@ -2181,7 +2543,9 @@ var Card_Data={
         "Effect": "如果上一场战斗失败，出售自身可获得5枚金币",
         "CardId": 1655,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "183": {
         "Name": "星光·艾欧丽娅",
@@ -2193,7 +2557,9 @@ var Card_Data={
         "Effect": "阵亡：消灭击败自身的精灵",
         "CardId": 4911,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "184": {
         "Name": "艾斯德诺",
@@ -2205,7 +2571,9 @@ var Card_Data={
         "Effect": "阵亡：下回合商店阶段开始时，随机获得1张上次战斗阶段的对手阵容中随机精灵的普通原始复制",
         "CardId": 3895,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "185": {
         "Name": "格里多格",
@@ -2217,7 +2585,9 @@ var Card_Data={
         "Effect": "生长：获得1枚金币",
         "CardId": 1556,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "186": {
         "Name": "幻草灵狮",
@@ -2229,7 +2599,9 @@ var Card_Data={
         "Effect": "入场：触发1次己方精灵所有生长效果",
         "CardId": 2618,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "187": {
         "Name": "春天使者",
@@ -2241,7 +2613,9 @@ var Card_Data={
         "Effect": "己方草系精灵的生长效果触发2次",
         "CardId": 2704,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "188": {
         "Name": "生灵之主·蒙娜丽莎",
@@ -2253,7 +2627,9 @@ var Card_Data={
         "Effect": "强毒；己方召唤草系精灵时，使其获得+4/+4同时自身永久获得+3/+3",
         "CardId": 2966,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "189": {
         "Name": "枫落殇·西叶",
@@ -2265,7 +2641,9 @@ var Card_Data={
         "Effect": "强毒；己方草系精灵触发生长效果时，使其永久获得+3/+3并在第1次触发时获得一张该精灵牌的原始复制（本阶段剩余：{0}）",
         "CardId": 4635,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "190": {
         "Name": "卡米欧",
@@ -2277,7 +2655,9 @@ var Card_Data={
         "Effect": "阵亡：本局游戏内，商店刷新后使随机1只精灵获得+3/+3",
         "CardId": 2329,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "191": {
         "Name": "丽娜菲",
@@ -2289,7 +2669,9 @@ var Card_Data={
         "Effect": "入场，阵亡：本局游戏内，商店刷新后使随机1只精灵获得+8/+8",
         "CardId": 3942,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "192": {
         "Name": "利刃之主·鲁斯王",
@@ -2301,7 +2683,9 @@ var Card_Data={
         "Effect": "护盾，连击；攻击前使己方场上水系精灵永久获得+2/+2",
         "CardId": 2947,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "193": {
         "Name": "凯尔大帝",
@@ -2313,7 +2697,9 @@ var Card_Data={
         "Effect": "出售水系精灵时额外获得1枚金币，每次商店阶段最多获得6枚（本阶段剩余：{0}）",
         "CardId": 2548,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "194": {
         "Name": "浩渺之源·努恩",
@@ -2325,7 +2711,9 @@ var Card_Data={
         "Effect": "战斗开始时，根据自身属性值总和的10%，使己方随机3只精灵获得属性值提升并对对方随机3只精灵造成等量伤害",
         "CardId": 4239,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "195": {
         "Name": "火爪雷德",
@@ -2337,7 +2725,9 @@ var Card_Data={
         "Effect": "嘲讽；阵亡：对场上除火系精灵外的所有精灵造成2点伤害",
         "CardId": 2720,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "196": {
         "Name": "焰魂·金斯特",
@@ -2349,7 +2739,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，己方火系精灵按位置顺序依次选择不重复的商店精灵牌获得其属性值，之后将其从商店移除",
         "CardId": 2863,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "197": {
         "Name": "布雷兹德",
@@ -2361,7 +2753,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，每有1只商店中的精灵被移除，自身永久获得+5/+5",
         "CardId": 2632,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "198": {
         "Name": "烈焰之主·炽焰金刚",
@@ -2373,7 +2767,9 @@ var Card_Data={
         "Effect": "己方火系精灵攻击和阵亡时，对随机1只对方精灵造成3点伤害，本场战斗每阵亡1只火系精灵造成的伤害提高1点（当前伤害：{0}）",
         "CardId": 2958,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "199": {
         "Name": "红莲之誓·安卡",
@@ -2385,7 +2781,9 @@ var Card_Data={
         "Effect": "攻击前在己方前排所有空位召唤随机等级3及以下原始状态的火系精灵（本阶段剩余：{0}）",
         "CardId": 4219,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "200": {
         "Name": "圣能·能量",
@@ -2397,7 +2795,9 @@ var Card_Data={
         "Effect": "阵亡：对击败自身的精灵造成自身攻击值的伤害，若阵亡前自身处于电力充能状态，伤害提升为两倍",
         "CardId": 2859,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "201": {
         "Name": "霆流·希拉",
@@ -2409,7 +2809,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，若自身处于电力充能状态，随机获得1张电系精灵牌",
         "CardId": 4736,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "202": {
         "Name": "九霄雷影",
@@ -2421,7 +2823,9 @@ var Card_Data={
         "Effect": "入场：获得1张电力充能；击败对手时获得1张电力充能",
         "CardId": 2611,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "203": {
         "Name": "雷暴·利斯塔",
@@ -2433,7 +2837,9 @@ var Card_Data={
         "Effect": "电力充能对自身生效时，使己方电系精灵永久获得+2/+2",
         "CardId": 3097,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "204": {
         "Name": "深渊狱神·哈迪斯",
@@ -2445,7 +2851,9 @@ var Card_Data={
         "Effect": "战斗开始时，若自身处于电力充能状态，则获得护盾；攻击前对与目标相邻的对方精灵造成自身攻击值50%的伤害，若自身处于电力充能状态，伤害比例提升为100%",
         "CardId": 3141,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "205": {
         "Name": "纳斯里",
@@ -2457,7 +2865,9 @@ var Card_Data={
         "Effect": "无法攻击；造成和受到的攻击伤害减半；受到攻击前使同列己方精灵永久获得+2/+2",
         "CardId": 2279,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "206": {
         "Name": "扎尔瑟隆",
@@ -2469,7 +2879,9 @@ var Card_Data={
         "Effect": "己方精灵受到攻击时，永久获得+2/+3",
         "CardId": 2729,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "207": {
         "Name": "斗魂·拉塞尔",
@@ -2481,7 +2893,9 @@ var Card_Data={
         "Effect": "己方拥有阵亡效果的精灵阵亡时，永久获得其一半的属性值",
         "CardId": 2868,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "208": {
         "Name": "麦索瑞尔",
@@ -2493,7 +2907,9 @@ var Card_Data={
         "Effect": "无法攻击；己方无法攻击的地面系精灵受到攻击时，使己方所有地面系精灵获得+1/+1",
         "CardId": 2754,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "209": {
         "Name": "狂沙之主·萨特",
@@ -2505,7 +2921,9 @@ var Card_Data={
         "Effect": "攻击前，随机召唤2只拥有阵亡效果的精灵并使这些精灵立刻发起攻击",
         "CardId": 4354,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "210": {
         "Name": "洛奇亚",
@@ -2517,7 +2935,9 @@ var Card_Data={
         "Effect": "己方等级5以下的飞行系精灵阵亡时，使己方星级最高的飞行系精灵获得其属性值的一半",
         "CardId": 2321,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "211": {
         "Name": "神佑之翼·炽天使",
@@ -2529,7 +2949,9 @@ var Card_Data={
         "Effect": "商店结束阶段，己方每有1种不同等级的精灵，使己方所有精灵获得+1/+1，飞行系精灵额外获得+2/+2",
         "CardId": 3014,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "212": {
         "Name": "阿诺纳西斯",
@@ -2541,7 +2963,9 @@ var Card_Data={
         "Effect": "入场：刷新1次商店，刷新的精灵牌等级必定各不相同",
         "CardId": 3257,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "213": {
         "Name": "冥王·断空",
@@ -2553,7 +2977,9 @@ var Card_Data={
         "Effect": "攻击前己方每有1种不同等级的精灵永久获得+4/+4",
         "CardId": 2491,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "214": {
         "Name": "圣耀之光·黄金天马",
@@ -2565,7 +2991,9 @@ var Card_Data={
         "Effect": "攻击前，对随机1只对方精灵造成等同于自身攻击值一半的伤害；己方前排精灵阵亡时，若星级低于自身，则自身立刻发动1次攻击",
         "CardId": 2670,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "215": {
         "Name": "源力·劫",
@@ -2577,7 +3005,9 @@ var Card_Data={
         "Effect": "每个商店阶段，对自身进行的首次吸附触发2次（本回合剩余：{0}）",
         "CardId": 3100,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "216": {
         "Name": "战争猎魔",
@@ -2589,7 +3019,9 @@ var Card_Data={
         "Effect": "阵亡：随机获得1张带有吸附效果的机械系精灵",
         "CardId": 3840,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "217": {
         "Name": "天阶机器人",
@@ -2601,7 +3033,9 @@ var Card_Data={
         "Effect": "每次使用商店法术牌时，对商店法术牌的目标机械系精灵吸附1只6/6的友情机器人",
         "CardId": 4651,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "218": {
         "Name": "炼狱刃龙兽",
@@ -2613,7 +3047,9 @@ var Card_Data={
         "Effect": "护盾；每次使用商店法术牌时，使己方拥有护盾的精灵获得+5攻击值",
         "CardId": 3448,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "219": {
         "Name": "对神兵器肯扎特",
@@ -2625,7 +3061,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，己方精灵每被吸附过1次，使其获得+5/+5",
         "CardId": 4749,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "220": {
         "Name": "月光之龙",
@@ -2637,7 +3075,9 @@ var Card_Data={
         "Effect": "商店阶段开始时，随机获得1张商店法术牌",
         "CardId": 2908,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "221": {
         "Name": "伽罗·八部天龙",
@@ -2649,7 +3089,9 @@ var Card_Data={
         "Effect": "战斗开始时，上次商店阶段每消耗3枚金币，使己方龙系精灵获得+1/+1",
         "CardId": 3117,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "222": {
         "Name": "太玄·九天圣龙",
@@ -2661,7 +3103,9 @@ var Card_Data={
         "Effect": "战斗开始时，使己方龙系精灵获得+1/+1，每次购买龙系精灵牌时升级效果（已升级：{0}）",
         "CardId": 3128,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "223": {
         "Name": "无上神龙",
@@ -2673,7 +3117,9 @@ var Card_Data={
         "Effect": "与自身相邻的龙系精灵永久保留战斗阶段获得的属性值和关键词效果",
         "CardId": 2768,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "224": {
         "Name": "万邪妖皇兰蒂斯",
@@ -2685,7 +3131,9 @@ var Card_Data={
         "Effect": "护盾；攻击前，若目标生命值低于自身攻击值，对其造成等同于自身攻击值的伤害同时自身获得连击（本阶段剩余：{0}）",
         "CardId": 3249,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "225": {
         "Name": "米鲁",
@@ -2697,7 +3145,9 @@ var Card_Data={
         "Effect": "阵亡：使对方随机1只精灵获得冻伤状态",
         "CardId": 161,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "226": {
         "Name": "玄冰兽",
@@ -2709,7 +3159,9 @@ var Card_Data={
         "Effect": "攻击前，使攻击目标获得冻伤状态",
         "CardId": 51,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "227": {
         "Name": "托尼",
@@ -2721,7 +3173,9 @@ var Card_Data={
         "Effect": "战斗开始时寒潮层数+1，层数达到2时重置，重置后永久获得+2/+2（寒潮层数：{0}/2）",
         "CardId": 158,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "228": {
         "Name": "古雷亚",
@@ -2733,7 +3187,9 @@ var Card_Data={
         "Effect": "战斗开始时，使对方攻击值最高的精灵获得冻伤状态",
         "CardId": 324,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "229": {
         "Name": "克洛亚",
@@ -2745,7 +3201,9 @@ var Card_Data={
         "Effect": "攻击前，使己方随机1只冰系精灵的寒潮层数+1",
         "CardId": 118,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "230": {
         "Name": "查库拉",
@@ -2757,7 +3215,9 @@ var Card_Data={
         "Effect": "每次攻击时寒潮层数+1，层数达到2时重置，重置后获得+4/+4（寒潮层数：{0}/2）",
         "CardId": 477,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "231": {
         "Name": "菲尔洛",
@@ -2769,7 +3229,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方冰系精灵，使其寒潮层数+2",
         "CardId": 1111,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "232": {
         "Name": "冰封雪灵",
@@ -2781,7 +3243,9 @@ var Card_Data={
         "Effect": "阵亡：使击败自身的对方精灵获得冰封状态",
         "CardId": 851,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "233": {
         "Name": "格多尔诺",
@@ -2793,7 +3257,9 @@ var Card_Data={
         "Effect": "攻击前若目标处于冻伤状态，永久获得+3/+3",
         "CardId": 514,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "234": {
         "Name": "符尔加登",
@@ -2805,7 +3271,9 @@ var Card_Data={
         "Effect": "己方相邻精灵攻击前寒潮层数+1，层数达到3时重置，重置后使相邻精灵永久获得+2/+2（寒潮层数：{0}/3）",
         "CardId": 638,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "235": {
         "Name": "法里埃德",
@@ -2817,7 +3285,9 @@ var Card_Data={
         "Effect": "己方精灵攻击处于冻伤或冰封的目标前，对随机1只对方精灵附加冻伤状态",
         "CardId": 2299,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "236": {
         "Name": "冰拳墨特",
@@ -2829,7 +3299,9 @@ var Card_Data={
         "Effect": "战斗开始时，使对方同列精灵获得冻伤状态",
         "CardId": 2725,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "237": {
         "Name": "希林顿",
@@ -2841,7 +3313,9 @@ var Card_Data={
         "Effect": "攻击前，若己方同排精灵均为冰系精灵，则使目标和相邻精灵获得冻伤状态",
         "CardId": 2031,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "238": {
         "Name": "艾伯特",
@@ -2853,7 +3327,9 @@ var Card_Data={
         "Effect": "入场：使己方精灵所有寒潮层数+1",
         "CardId": 1715,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "239": {
         "Name": "摩耶斯特",
@@ -2865,7 +3341,9 @@ var Card_Data={
         "Effect": "己方精灵受到攻击前寒潮层数+1，层数达到3时重置，重置后使相邻精灵永久获得+2/+2（寒潮层数：{0}/3）",
         "CardId": 2542,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "240": {
         "Name": "冰凰兽",
@@ -2877,7 +3355,9 @@ var Card_Data={
         "Effect": "攻击前，场上每存在1只处于冻伤状态的精灵，永久获得+3/+3，不存在处于冻伤状态的精灵时，使己方最靠前精灵的寒潮层数+2",
         "CardId": 2860,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "241": {
         "Name": "冥王·苍月",
@@ -2889,7 +3369,9 @@ var Card_Data={
         "Effect": "对方精灵的冻伤状态触发时，对所有对方精灵造成2点伤害，每次触发造成的伤害+1（当前伤害：{0}）",
         "CardId": 2505,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "242": {
         "Name": "雪色麒麟",
@@ -2901,7 +3383,9 @@ var Card_Data={
         "Effect": "对方精灵的冻伤状态触发伤害提高至15%，每次触发时使己方所有冰系精灵永久获得+3/+3",
         "CardId": 2707,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "243": {
         "Name": "艾尼维亚",
@@ -2913,7 +3397,9 @@ var Card_Data={
         "Effect": "攻击前移除对方所有冻伤状态，每移除1个使己方所有冰系精灵寒潮层数+1，同时永久获得+6/+6",
         "CardId": 2459,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "244": {
         "Name": "灭世战魂",
@@ -2925,7 +3411,9 @@ var Card_Data={
         "Effect": "护盾；自身攻击前永久获得+5/+5；自身攻击前寒潮层数+1，层数达到2时重置，重置后对当前攻击目标造成自身攻击值的伤害（寒潮层数：{0}/2）",
         "CardId": 2568,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "245": {
         "Name": "风凌雪",
@@ -2937,7 +3425,9 @@ var Card_Data={
         "Effect": "己方精灵的寒潮层数结算触发时触发2次",
         "CardId": 3533,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "246": {
         "Name": "极寒魔兽",
@@ -2949,7 +3439,9 @@ var Card_Data={
         "Effect": "嘲讽；受到攻击后使攻击自身的对方精灵获得冻伤状态，自身永久获得+5/+5，同时使己方冰系精灵永久获得+2/+2",
         "CardId": 3926,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "247": {
         "Name": "极度冰凌·阿克希亚",
@@ -2961,7 +3453,9 @@ var Card_Data={
         "Effect": "对方精灵的冻伤状态触发后，使其获得冰封状态，同时自身永久获得+10/+10",
         "CardId": 4942,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "248": {
         "Name": "柯尔德",
@@ -2973,7 +3467,9 @@ var Card_Data={
         "Effect": "己方冰系精灵被击败时寒潮层数+1，层数达到8时重置，重置后自身属性值提高20%（寒潮层数：{0}/8）",
         "CardId": 2844,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "249": {
         "Name": "苍穹之望·艾希丝",
@@ -2985,7 +3481,9 @@ var Card_Data={
         "Effect": "己方精灵寒潮层数重置时，使对方随机1只精灵获得冻伤效果；战斗开始时，己方所有冰系精灵的寒潮层数+2",
         "CardId": 4068,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "250": {
         "Name": "金笔书圣",
@@ -2997,7 +3495,9 @@ var Card_Data={
         "Effect": "入场：招募1只己方场上精灵数量最多的系别的精灵",
         "CardId": 3209,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "251": {
         "Name": "无上剑神·鲁伊斯",
@@ -3009,7 +3509,9 @@ var Card_Data={
         "Effect": "攻击后，有25%概率继续发起1次攻击",
         "CardId": 3764,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 0,
+        "Display": 0
     },
     "252": {
         "Name": "神王宙斯",
@@ -3021,7 +3523,9 @@ var Card_Data={
         "Effect": "被视为所有系别；法术牌指定自身为目标时，生效1次系别全明星的效果",
         "CardId": 2313,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "253": {
         "Name": "祖拉",
@@ -3033,7 +3537,9 @@ var Card_Data={
         "Effect": "具现：获得1张念力强化",
         "CardId": 196,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "254": {
         "Name": "祖洛",
@@ -3045,7 +3551,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，自身永久获得+1/+1",
         "CardId": 594,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "255": {
         "Name": "伊娅丝",
@@ -3057,7 +3565,9 @@ var Card_Data={
         "Effect": "具现：获得1张坚韧意志",
         "CardId": 234,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "256": {
         "Name": "阿尔比零",
@@ -3069,7 +3579,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，使自身下一场战斗首次受到的攻击伤害降低3点，最低降至1点（本阶段剩余：{0}）",
         "CardId": 500,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "257": {
         "Name": "艾迪希洛",
@@ -3081,7 +3593,9 @@ var Card_Data={
         "Effect": "具现：获得1张异能增幅",
         "CardId": 140,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "258": {
         "Name": "艾尔伊洛",
@@ -3093,7 +3607,9 @@ var Card_Data={
         "Effect": "具现：获得1张潜能觉醒",
         "CardId": 297,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "259": {
         "Name": "墨杜萨",
@@ -3105,7 +3621,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，招募1张等级不高于3的具现法术（本阶段剩余：{0}）",
         "CardId": 587,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "260": {
         "Name": "奈尼芬多",
@@ -3117,7 +3635,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，自身永久获得+2/+2，并使所有相邻己方精灵永久获得+1/+1（本阶段剩余：{0}）",
         "CardId": 264,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "261": {
         "Name": "萨菲罗",
@@ -3129,7 +3649,9 @@ var Card_Data={
         "Effect": "具现：获得1张心灵链接",
         "CardId": 1081,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "262": {
         "Name": "艾隆尼斯",
@@ -3141,7 +3663,9 @@ var Card_Data={
         "Effect": "从手牌放置到场上时，获得1张真实具现；使用真实具现后，自身永久获得+4/+4",
         "CardId": 1162,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "263": {
         "Name": "克米蒂亚",
@@ -3153,7 +3677,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，使己方所有超能系精灵永久获得+1/+1（本阶段剩余：{0}）",
         "CardId": 1878,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "264": {
         "Name": "时空之零",
@@ -3165,7 +3691,9 @@ var Card_Data={
         "Effect": "具现：获得1张记忆回响；使用记忆回响后，自身永久获得+4/+4",
         "CardId": 1279,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "265": {
         "Name": "卡德玛斯特",
@@ -3177,7 +3705,9 @@ var Card_Data={
         "Effect": "从手牌放置到场上时，获得1张灵能呼唤；使用灵能呼唤后，获得等同于招募精灵等级的属性值",
         "CardId": 2351,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "266": {
         "Name": "时钟试炼官·宙",
@@ -3189,7 +3719,9 @@ var Card_Data={
         "Effect": "具现：获得1张精神屏障；己方精灵获得护盾时，使己方所有超能系精灵获得+2/+2",
         "CardId": 4251,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "267": {
         "Name": "魔钰",
@@ -3201,7 +3733,9 @@ var Card_Data={
         "Effect": "每个商店阶段首次购买超能系精灵后，本局游戏内具现法术额外使本次法术生效的精灵获得+1/+1",
         "CardId": 3567,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "268": {
         "Name": "梦魔·狄修卡",
@@ -3213,7 +3747,9 @@ var Card_Data={
         "Effect": "商店阶段指定己方精灵的具现法术效果会同时作用于随机1只与该精灵相邻的精灵（本阶段剩余：{0}）；法术牌指定自身为目标时，招募1张可以指定精灵目标的具现法术（本阶段剩余：{1}）",
         "CardId": 3113,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "269": {
         "Name": "梦·赫尔墨斯",
@@ -3225,7 +3761,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，使自身下一场战斗额外进行1次攻击（本阶段剩余：{0}）",
         "CardId": 3420,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "270": {
         "Name": "梅林",
@@ -3237,7 +3775,9 @@ var Card_Data={
         "Effect": "使用指定目标的具现法术时，获得该法术的1张复制（本阶段剩余：{0}）",
         "CardId": 4509,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "271": {
         "Name": "月之女神狄安娜",
@@ -3249,7 +3789,9 @@ var Card_Data={
         "Effect": "每次使用具现法术时，使该法术连续使用2次",
         "CardId": 3499,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "272": {
         "Name": "海瑟薇",
@@ -3261,7 +3803,9 @@ var Card_Data={
         "Effect": "每次使用具现法术时，使己方所有超能系精灵获得+2/+2",
         "CardId": 3211,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "273": {
         "Name": "布布种子",
@@ -3273,7 +3817,9 @@ var Card_Data={
         "Effect": "己方每召唤一只草系精灵，获得+2生命值",
         "CardId": 1,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "274": {
         "Name": "巨型仙人掌",
@@ -3285,7 +3831,9 @@ var Card_Data={
         "Effect": "生长：获得+2/+1；升级商店金币数量-1",
         "CardId": 18,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "275": {
         "Name": "依依",
@@ -3297,7 +3845,9 @@ var Card_Data={
         "Effect": "入场：召唤一只4/4的依卡莱恩",
         "CardId": 83,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "276": {
         "Name": "小豆芽",
@@ -3309,7 +3859,9 @@ var Card_Data={
         "Effect": "出售时随机获得2张草系精灵牌",
         "CardId": 27,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "277": {
         "Name": "卡其沙",
@@ -3321,7 +3873,9 @@ var Card_Data={
         "Effect": "生长：获得+4生命值",
         "CardId": 212,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "278": {
         "Name": "蘑菇怪",
@@ -3333,7 +3887,9 @@ var Card_Data={
         "Effect": "攻击时造成和受到的伤害均提高100%",
         "CardId": 47,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "279": {
         "Name": "丽莎布布",
@@ -3345,7 +3901,9 @@ var Card_Data={
         "Effect": "强毒；己方每召唤一只草系精灵，永久获得+2/+4",
         "CardId": 303,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "280": {
         "Name": "三叶草",
@@ -3357,7 +3915,9 @@ var Card_Data={
         "Effect": "入场：使己方同排其他草系精灵获得+10生命值",
         "CardId": 3836,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "281": {
         "Name": "弗希斯",
@@ -3369,7 +3929,9 @@ var Card_Data={
         "Effect": "生长：己方随机3张草系精灵获得0/+4",
         "CardId": 1477,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "282": {
         "Name": "菜菜子",
@@ -3381,7 +3943,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方草系精灵，立刻触发其生长效果2次",
         "CardId": 3101,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "283": {
         "Name": "芙莉依儿",
@@ -3393,7 +3957,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方草系精灵，使其获得强毒",
         "CardId": 1199,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "284": {
         "Name": "草灵灵",
@@ -3405,7 +3971,9 @@ var Card_Data={
         "Effect": "入场：己方同列其他精灵为草系精灵时，招募2张草系精灵牌",
         "CardId": 2513,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "285": {
         "Name": "神·始祖灵兽",
@@ -3417,7 +3985,9 @@ var Card_Data={
         "Effect": "使用草系精灵牌后，使己方场上的草系精灵永久获得+2/+2",
         "CardId": 2662,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "286": {
         "Name": "神鹿仙灵",
@@ -3429,7 +3999,9 @@ var Card_Data={
         "Effect": "己方草系精灵触发强毒时，使己方草系精灵永久获得+2/+4",
         "CardId": 3077,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "287": {
         "Name": "加尔鲁特",
@@ -3441,7 +4013,9 @@ var Card_Data={
         "Effect": "生长：己方草系精灵获得+2/+2，己方场上每有1个生长效果额外获得+2/+2",
         "CardId": 4606,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "288": {
         "Name": "玛洛恩",
@@ -3453,7 +4027,9 @@ var Card_Data={
         "Effect": "自身在场时，己方草系精灵前2次失去强毒时获得1次强毒",
         "CardId": 3534,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "289": {
         "Name": "哈德萨",
@@ -3465,7 +4041,9 @@ var Card_Data={
         "Effect": "己方草系精灵触发强毒时，永久获得+4/+4",
         "CardId": 739,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "290": {
         "Name": "逆天狂战",
@@ -3477,7 +4055,9 @@ var Card_Data={
         "Effect": "连击；生长：使己方随机2只草系精灵获得+6/+2",
         "CardId": 2092,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "291": {
         "Name": "魔灵仙女",
@@ -3489,7 +4069,9 @@ var Card_Data={
         "Effect": "自身属性提升时，使己方其他草系精灵获得+2/+2",
         "CardId": 2798,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "292": {
         "Name": "茉蕊儿",
@@ -3501,7 +4083,9 @@ var Card_Data={
         "Effect": "护盾，己方同排草系精灵触发强毒时，获得+10/+10和护盾",
         "CardId": 3322,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "293": {
         "Name": "伊优",
@@ -3513,7 +4097,9 @@ var Card_Data={
         "Effect": "攻击时获得+2/+2",
         "CardId": 4,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "294": {
         "Name": "贝尔",
@@ -3525,7 +4111,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内使商店中的水系精灵获得+2/+2",
         "CardId": 30,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "295": {
         "Name": "尼布",
@@ -3537,7 +4125,9 @@ var Card_Data={
         "Effect": "护盾",
         "CardId": 95,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "296": {
         "Name": "布鲁",
@@ -3549,7 +4139,9 @@ var Card_Data={
         "Effect": "入场：随机获得2张等级1的水系精灵牌",
         "CardId": 108,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "297": {
         "Name": "水晶鸭",
@@ -3561,7 +4153,9 @@ var Card_Data={
         "Effect": "出售时获得2张1/2的果冻鸭",
         "CardId": 76,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "298": {
         "Name": "卡西露",
@@ -3573,7 +4167,9 @@ var Card_Data={
         "Effect": "出售时使己方随机1只水系精灵获得+4/+4",
         "CardId": 786,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "299": {
         "Name": "凡利迪",
@@ -3585,7 +4181,9 @@ var Card_Data={
         "Effect": "入场：获得2次免费的刷新",
         "CardId": 3069,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "300": {
         "Name": "鲁斯王",
@@ -3597,7 +4195,9 @@ var Card_Data={
         "Effect": "连击；攻击时永久获得+2/+2",
         "CardId": 306,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "301": {
         "Name": "巴伯洛",
@@ -3609,7 +4209,9 @@ var Card_Data={
         "Effect": "出售时，在本局游戏内使商店中的精灵获得+4/+4",
         "CardId": 976,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "302": {
         "Name": "钢牙鲨",
@@ -3621,7 +4223,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，随机移除商店中1只水系精灵并获得其属性值",
         "CardId": 34,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "303": {
         "Name": "布鲁卡卡",
@@ -3633,7 +4237,9 @@ var Card_Data={
         "Effect": "入场：随机获得2张水系精灵牌",
         "CardId": 1297,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "304": {
         "Name": "纳卡洛哈",
@@ -3645,7 +4251,9 @@ var Card_Data={
         "Effect": "出售时使己方场上的水系精灵永久获得+2/+2，每次生效时下次出售获得的属性值提升（提升次数：{0}）",
         "CardId": 2271,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "305": {
         "Name": "神·鱼龙王",
@@ -3657,7 +4265,9 @@ var Card_Data={
         "Effect": "使用水系精灵牌后，使商店中的水系精灵牌在本局游戏中获得+2/+2",
         "CardId": 2485,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "306": {
         "Name": "镇魂约凡撒",
@@ -3669,7 +4279,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内使商店中的水系精灵获得+8/+8",
         "CardId": 4752,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "307": {
         "Name": "海神·波塞冬",
@@ -3681,7 +4293,9 @@ var Card_Data={
         "Effect": "护盾，连击；击败目标后，对随机2只相邻的对方精灵造成超过目标生命值的伤害；每次出售水系精灵时，根据其等级提高之后战斗阶段造成的攻击伤害（伤害增加：{0}）",
         "CardId": 2993,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "308": {
         "Name": "苍魂·青龙",
@@ -3693,7 +4307,9 @@ var Card_Data={
         "Effect": "嘲讽；入场，阵亡：随机获得2张水系精灵牌",
         "CardId": 2545,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "309": {
         "Name": "宝贝鲤",
@@ -3705,7 +4321,9 @@ var Card_Data={
         "Effect": "己方水系精灵入场效果触发时，计数+1，计数累计到20次时，获得一张觉醒状态的神·鱼龙王（当前计数：{0}）",
         "CardId": 346,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "310": {
         "Name": "奥特克伯",
@@ -3717,7 +4335,9 @@ var Card_Data={
         "Effect": "嘲讽，出售水系精灵牌时永久获得+2/+2",
         "CardId": 2171,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "311": {
         "Name": "瀚海界王",
@@ -3729,7 +4349,9 @@ var Card_Data={
         "Effect": "入场：刷新1次商店，将商店最左侧的1张精灵牌变为商店等级+1的水属性精灵牌",
         "CardId": 2983,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "312": {
         "Name": "沧岚",
@@ -3741,7 +4363,9 @@ var Card_Data={
         "Effect": "攻击时对对方所有精灵造成2点伤害，使用水系精灵牌后伤害+2，若攻击时己方没有其他精灵，伤害提升效果翻倍（增伤次数：{0}）",
         "CardId": 3105,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "313": {
         "Name": "小火猴",
@@ -3753,7 +4377,9 @@ var Card_Data={
         "Effect": "己方火系精灵阵亡时，对随机对方精灵造成1次2点伤害",
         "CardId": 7,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "314": {
         "Name": "巴多",
@@ -3765,7 +4391,9 @@ var Card_Data={
         "Effect": "使用火系精灵牌后，对己方赛尔造成2点伤害并获得+4/+2",
         "CardId": 133,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "315": {
         "Name": "火晶兽",
@@ -3777,7 +4405,9 @@ var Card_Data={
         "Effect": "阵亡：随机召唤2只等级2及以下的火系精灵",
         "CardId": 208,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "316": {
         "Name": "贝尔鲁斯",
@@ -3789,7 +4419,9 @@ var Card_Data={
         "Effect": "阵亡：召唤两只2/2的火炎贝",
         "CardId": 40,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "317": {
         "Name": "迪尔克",
@@ -3801,7 +4433,9 @@ var Card_Data={
         "Effect": "商店阶段己方赛尔受到伤害后，回溯受到的伤害值，获得+2生命值",
         "CardId": 90,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "318": {
         "Name": "吉尔",
@@ -3813,7 +4447,9 @@ var Card_Data={
         "Effect": "己方火系精灵阵亡时，永久获得+2/+4",
         "CardId": 35,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "319": {
         "Name": "里奥斯",
@@ -3825,7 +4461,9 @@ var Card_Data={
         "Effect": "刷新商店的消耗不为0时，消耗的金币改为生命值（本阶段剩余：{0}）",
         "CardId": 42,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "320": {
         "Name": "魔焰猩猩",
@@ -3837,7 +4475,9 @@ var Card_Data={
         "Effect": "己方火系精灵阵亡时，对随机对方精灵造成2次6点伤害",
         "CardId": 309,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "321": {
         "Name": "克莱芬",
@@ -3849,7 +4489,9 @@ var Card_Data={
         "Effect": "每召唤1只火系精灵，永久获得+2生命值；受到伤害时，召唤一只4/2的克迪",
         "CardId": 855,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "322": {
         "Name": "吉米丽娅",
@@ -3861,7 +4503,9 @@ var Card_Data={
         "Effect": "己方其他火系精灵造成伤害后，永久获得+2/+4",
         "CardId": 599,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "323": {
         "Name": "霍伊特",
@@ -3873,7 +4517,9 @@ var Card_Data={
         "Effect": "入场：招募2张火系精灵牌，对己方赛尔造成等同于其等级的伤害",
         "CardId": 1979,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "324": {
         "Name": "地狱兽",
@@ -3885,7 +4531,9 @@ var Card_Data={
         "Effect": "己方火系精灵阵亡时，使随机2只己方精灵永久获得+4/+4",
         "CardId": 2325,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "325": {
         "Name": "血魔·泰沃西",
@@ -3897,7 +4545,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内使商店中等级3及以下的精灵获得+6/+6",
         "CardId": 3120,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "326": {
         "Name": "神·炎魔",
@@ -3909,7 +4559,9 @@ var Card_Data={
         "Effect": "商店阶段己方赛尔受到伤害后，回溯受到的伤害值，并使商店中的火系精灵牌在本回合获得+6/+6",
         "CardId": 2464,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "327": {
         "Name": "潘克多斯",
@@ -3921,7 +4573,9 @@ var Card_Data={
         "Effect": "己方其他火系精灵造成伤害后，使其他己方精灵获得+2/+2",
         "CardId": 4344,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "328": {
         "Name": "炽凰·朱雀",
@@ -3933,7 +4587,9 @@ var Card_Data={
         "Effect": "攻击前对随机6只对方精灵造成己方场上火系精灵数量x2的伤害；阵亡：召唤0/10的炽凰之源",
         "CardId": 2676,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "329": {
         "Name": "赤西西比",
@@ -3945,7 +4601,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内使商店中的精灵获得+4/+4",
         "CardId": 337,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "330": {
         "Name": "贝尼米",
@@ -3957,7 +4615,9 @@ var Card_Data={
         "Effect": "嘲讽；阵亡：召唤3只2/4且具有嘲讽的贝尼",
         "CardId": 2364,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "331": {
         "Name": "赫尔托罗克",
@@ -3969,7 +4629,9 @@ var Card_Data={
         "Effect": "入场：根据己方赛尔已损失的生命值获得双倍属性值",
         "CardId": 2584,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "332": {
         "Name": "艾恩斯",
@@ -3981,7 +4643,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，每有1只商店中的精灵被移除，己方火系精灵永久获得+4/+6；当回合每刷新2次商店，最左侧精灵必为火系精灵（距离触发：{0}）",
         "CardId": 2739,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "333": {
         "Name": "比比鼠",
@@ -3993,7 +4657,9 @@ var Card_Data={
         "Effect": "入场：使己方同列其他精灵获得+2/+4",
         "CardId": 13,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "334": {
         "Name": "古斯",
@@ -4005,7 +4671,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，使己方同列其他精灵永久获得+2/+2",
         "CardId": 4710,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "335": {
         "Name": "吉尼亚斯",
@@ -4017,7 +4685,9 @@ var Card_Data={
         "Effect": "战斗阶段开始时，随机使1只相邻的精灵获得+2/+2",
         "CardId": 147,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "336": {
         "Name": "罗奇",
@@ -4029,7 +4699,9 @@ var Card_Data={
         "Effect": "攻击前使随机1只己方电系精灵获得+2/+4，若自身处于电力充能状态则属性值提升变为+4/+8并永久保留",
         "CardId": 43,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "337": {
         "Name": "利利",
@@ -4041,7 +4713,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，若自身与电系精灵相邻则永久获得+6/+6",
         "CardId": 19,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "338": {
         "Name": "泰瑞",
@@ -4053,7 +4727,9 @@ var Card_Data={
         "Effect": "攻击时若自身与电系精灵相邻则使自身和相邻的电系精灵获得+4/+4",
         "CardId": 403,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "339": {
         "Name": "卡尔加斯",
@@ -4065,7 +4741,9 @@ var Card_Data={
         "Effect": "攻击前，若自身处于电力充能状态，自身攻击值翻三倍",
         "CardId": 99,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "340": {
         "Name": "艾丝柏",
@@ -4077,7 +4755,9 @@ var Card_Data={
         "Effect": "入场：入场后若自身与电系精灵相邻则获得2张电力充能",
         "CardId": 361,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "341": {
         "Name": "格斯克",
@@ -4089,7 +4769,9 @@ var Card_Data={
         "Effect": "战斗开始时，若自身处于电力充能状态，则对随机2个目标造成6点伤害，重复2次",
         "CardId": 1608,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "342": {
         "Name": "伊森特",
@@ -4101,7 +4783,9 @@ var Card_Data={
         "Effect": "攻击时若自身与电系精灵相邻，永久获得+4攻击值；阵亡：使相邻的电系精灵双倍获得自身攻击值",
         "CardId": 2265,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "343": {
         "Name": "雷霆虎卫",
@@ -4113,7 +4797,9 @@ var Card_Data={
         "Effect": "相邻的电系精灵受到攻击后使其获得护盾（剩余次数：{0}）",
         "CardId": 2555,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "344": {
         "Name": "巴里修斯",
@@ -4125,7 +4811,9 @@ var Card_Data={
         "Effect": "护盾；自身失去护盾时获得2张电力充能",
         "CardId": 1212,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "345": {
         "Name": "银月狼王",
@@ -4137,7 +4825,9 @@ var Card_Data={
         "Effect": "攻击时使己方同排电系精灵永久获得+2/+2，并获得2张电力充能",
         "CardId": 3171,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "346": {
         "Name": "极天斗皇",
@@ -4149,7 +4839,9 @@ var Card_Data={
         "Effect": "嘲讽；相邻的电系精灵攻击后，永久获得+8/+8",
         "CardId": 2906,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "347": {
         "Name": "天尊·白虎",
@@ -4161,7 +4853,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，己方场上每有一只其他电系精灵，永久获得+6/+6",
         "CardId": 2581,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "348": {
         "Name": "守护者·艾里克",
@@ -4173,7 +4867,9 @@ var Card_Data={
         "Effect": "进入手牌的电力充能改为立刻使用；每次使用电力充能时自身永久获得+6/+6",
         "CardId": 3705,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "349": {
         "Name": "雷灵狮",
@@ -4185,7 +4881,9 @@ var Card_Data={
         "Effect": "战斗开始时，若相邻精灵均为电系，则获得2张电力充能",
         "CardId": 2202,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "350": {
         "Name": "食雷兽",
@@ -4197,7 +4895,9 @@ var Card_Data={
         "Effect": "入场：若己方同列精灵为电系精灵，则招募3张电系精灵牌，并将同列电系精灵移除",
         "CardId": 2942,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "351": {
         "Name": "赫尔卡",
@@ -4209,7 +4909,9 @@ var Card_Data={
         "Effect": "与自身相邻的精灵均被视为电系精灵；从己方手牌中使用电力充能时，生效2次电力充能的效果",
         "CardId": 2824,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "352": {
         "Name": "格劳瑞",
@@ -4221,7 +4923,9 @@ var Card_Data={
         "Effect": "战斗开始时，若相邻精灵均为电系，则获得护盾，且本回合战斗时额外进行2次攻击；攻击时若己方同列其他精灵为电系精灵则对攻击目标同列的对方精灵造成等同于自身攻击值两倍的伤害",
         "CardId": 3150,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "353": {
         "Name": "丁格",
@@ -4233,7 +4937,9 @@ var Card_Data={
         "Effect": "阵亡：召唤随机2只等级1的精灵",
         "CardId": 105,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "354": {
         "Name": "晶岩兽",
@@ -4245,7 +4951,9 @@ var Card_Data={
         "Effect": "己方地面系精灵阵亡时，永久获得+2攻击值",
         "CardId": 203,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "355": {
         "Name": "寄宿岩",
@@ -4257,7 +4965,9 @@ var Card_Data={
         "Effect": "无法攻击",
         "CardId": 376,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "356": {
         "Name": "纳多雷",
@@ -4269,7 +4979,9 @@ var Card_Data={
         "Effect": "嘲讽；无法攻击",
         "CardId": 88,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "357": {
         "Name": "格林",
@@ -4281,7 +4993,9 @@ var Card_Data={
         "Effect": "每有一只己方精灵触发阵亡效果，获得+2/+2",
         "CardId": 62,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "358": {
         "Name": "米洛尼",
@@ -4293,7 +5007,9 @@ var Card_Data={
         "Effect": "阵亡：对随机对方精灵造成10点伤害",
         "CardId": 236,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "359": {
         "Name": "鲁加斯",
@@ -4305,7 +5021,9 @@ var Card_Data={
         "Effect": "每有一只己方精灵触发阵亡效果，对随机2只对方精灵造成4点伤害",
         "CardId": 55,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "360": {
         "Name": "卡斯达克",
@@ -4317,7 +5035,9 @@ var Card_Data={
         "Effect": "每有一只己方精灵触发阵亡效果，永久获得+2/+4",
         "CardId": 180,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "361": {
         "Name": "塔奇拉顿",
@@ -4329,7 +5049,9 @@ var Card_Data={
         "Effect": "无法攻击；受到攻击时升级商店金币数量-2",
         "CardId": 58,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "362": {
         "Name": "迪符特",
@@ -4341,7 +5063,9 @@ var Card_Data={
         "Effect": "无法攻击；己方其他精灵攻击后，对随机2只对方精灵造成4点伤害",
         "CardId": 804,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "363": {
         "Name": "德拉蒙德",
@@ -4353,7 +5077,9 @@ var Card_Data={
         "Effect": "嘲讽，无法攻击；受到攻击前永久获得+4/+4",
         "CardId": 4047,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "364": {
         "Name": "格鲁斯特",
@@ -4365,7 +5091,9 @@ var Card_Data={
         "Effect": "每有一只己方精灵触发阵亡效果，使己方同列地面系精灵永久获得+4/+4",
         "CardId": 1346,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "365": {
         "Name": "纳瓦雷多",
@@ -4377,7 +5105,9 @@ var Card_Data={
         "Effect": "嘲讽；无法攻击，受到攻击后对攻击自身的精灵造成4点伤害，每次触发或受到对手攻击并使对手阵亡时伤害永久增加2点（增伤次数：{0}）",
         "CardId": 2865,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "366": {
         "Name": "萨瑞罗斯",
@@ -4389,7 +5119,9 @@ var Card_Data={
         "Effect": "无法攻击，受到攻击后使己方地面系精灵永久获得+4/+4",
         "CardId": 2856,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "367": {
         "Name": "震天·猛虎王",
@@ -4401,7 +5133,9 @@ var Card_Data={
         "Effect": "攻击时对攻击目标左右相邻的对方精灵造成等同于自身攻击值的伤害；攻击前使己方拥有无法攻击效果的精灵永久获得+6/+6",
         "CardId": 2563,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "368": {
         "Name": "北冥·玄武",
@@ -4413,7 +5147,9 @@ var Card_Data={
         "Effect": "阵亡：触发除自身同名卡外己方精灵阵亡效果2次",
         "CardId": 3010,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "369": {
         "Name": "卡拉尼",
@@ -4425,7 +5161,9 @@ var Card_Data={
         "Effect": "阵亡：使己方地面系精灵获得+4/+4",
         "CardId": 654,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "370": {
         "Name": "地葬界王",
@@ -4437,7 +5175,9 @@ var Card_Data={
         "Effect": "阵亡：随机召唤除自身外，具有阵亡效果的4只地面系精灵，召唤时同名的精灵最多召唤1只，使其具有原始属性",
         "CardId": 2991,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "371": {
         "Name": "莱茵哈特",
@@ -4449,7 +5189,9 @@ var Card_Data={
         "Effect": "己方地面精灵攻击时，使其触发自身的阵亡效果；每有一只己方精灵触发阵亡效果，永久获得+4/+4",
         "CardId": 3174,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "372": {
         "Name": "擎天力神·海拉克斯",
@@ -4461,7 +5203,9 @@ var Card_Data={
         "Effect": "己方无法攻击的精灵受到攻击时，自身和该精灵永久获得+10/+10",
         "CardId": 3505,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "373": {
         "Name": "皮皮",
@@ -4473,7 +5217,9 @@ var Card_Data={
         "Effect": "护盾",
         "CardId": 10,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "374": {
         "Name": "毛毛",
@@ -4485,7 +5231,9 @@ var Card_Data={
         "Effect": "战斗开始时立刻发动1次攻击",
         "CardId": 22,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "375": {
         "Name": "哈尔浮",
@@ -4497,7 +5245,9 @@ var Card_Data={
         "Effect": "连击",
         "CardId": 26,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "376": {
         "Name": "浮空苗",
@@ -4509,7 +5259,9 @@ var Card_Data={
         "Effect": "入场：获得2张空气动力学",
         "CardId": 249,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "377": {
         "Name": "灵翼蜂",
@@ -4521,7 +5273,9 @@ var Card_Data={
         "Effect": "战斗开始时立刻发动1次攻击，攻击时获得+4攻击值，攻击后排精灵时额外获得+4生命值",
         "CardId": 155,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "378": {
         "Name": "贝迪",
@@ -4533,7 +5287,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方飞行系精灵，使其获得连击和+2/+2",
         "CardId": 2588,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "379": {
         "Name": "乌力朴",
@@ -4545,7 +5301,9 @@ var Card_Data={
         "Effect": "连击；阵亡：使己方攻击值最高的2只飞行系精灵获得护盾",
         "CardId": 268,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "380": {
         "Name": "巨镰鸟",
@@ -4557,7 +5315,9 @@ var Card_Data={
         "Effect": "攻击时对攻击目标同列的精灵造成等同于自身攻击值两倍的伤害",
         "CardId": 345,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "381": {
         "Name": "提亚斯",
@@ -4569,7 +5329,9 @@ var Card_Data={
         "Effect": "入场：使己方等级最高的2只精灵获得+6/+2",
         "CardId": 69,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "382": {
         "Name": "克鲁斯",
@@ -4581,7 +5343,9 @@ var Card_Data={
         "Effect": "相邻己方飞行系精灵攻击后使其获得护盾（本阶段剩余：{0}）",
         "CardId": 1521,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "383": {
         "Name": "托鲁克",
@@ -4593,7 +5357,9 @@ var Card_Data={
         "Effect": "战斗开始时对生命值最低的对方精灵发起1次攻击，攻击后排精灵时获得+4/+2；攻击前，若攻击目标生命值低于自身攻击值，则对其造成等同于自身攻击值的伤害并使自身获得连击，每阶段最多触发1次（本阶段剩余：{0}）",
         "CardId": 865,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "384": {
         "Name": "阿哆啦",
@@ -4605,7 +5371,9 @@ var Card_Data={
         "Effect": "己方飞行系精灵攻击前，使其永久获得+4/+2",
         "CardId": 584,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "385": {
         "Name": "贝迪恩斯",
@@ -4617,7 +5385,9 @@ var Card_Data={
         "Effect": "入场：使己方所有飞行系精灵获得+2/+2，己方每有一种等级不同的精灵重复1次",
         "CardId": 2609,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "386": {
         "Name": "托鲁克尔",
@@ -4629,7 +5399,9 @@ var Card_Data={
         "Effect": "战斗开始时对生命值最低的对方精灵发起1次攻击，发起的攻击击败对方精灵时获得护盾并永久保留本回合战斗获得的属性值；攻击后排精灵时获得+8/+8",
         "CardId": 2861,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "387": {
         "Name": "净天云神",
@@ -4641,7 +5413,9 @@ var Card_Data={
         "Effect": "己方精灵的连击效果触发3次，连击触发时使其永久获得+4/+4",
         "CardId": 2585,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "388": {
         "Name": "千夜死神",
@@ -4653,7 +5427,9 @@ var Card_Data={
         "Effect": "己方每有1种不同等级的精灵，自身额外发动1次攻击；攻击前，对攻击目标同排的精灵造成6点伤害",
         "CardId": 2999,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "389": {
         "Name": "风翼飞镰",
@@ -4665,7 +5441,9 @@ var Card_Data={
         "Effect": "战斗开始时，若己方精灵此时发动攻击，随机获得2张飞行系精灵牌，并使场上的飞行系精灵获得+4/+4",
         "CardId": 3234,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "390": {
         "Name": "安吉拉",
@@ -4677,7 +5455,9 @@ var Card_Data={
         "Effect": "入场：选择商店中1张飞行系精灵牌，获得该卡牌并使其获得连击效果",
         "CardId": 819,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "391": {
         "Name": "天玄界王",
@@ -4689,7 +5469,9 @@ var Card_Data={
         "Effect": "战斗开始时，使己方攻击值最高的2只飞行系精灵获得连击和护盾；战斗开始时立刻发动1次攻击",
         "CardId": 2976,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "392": {
         "Name": "凡尔斯",
@@ -4701,7 +5483,9 @@ var Card_Data={
         "Effect": "连击；战斗开始时立刻发动1次攻击；攻击时己方本场战斗每阵亡1只飞行系精灵，永久获得+10/+10",
         "CardId": 2988,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "393": {
         "Name": "西塔",
@@ -4713,7 +5497,9 @@ var Card_Data={
         "Effect": "护盾，阵亡：召唤2只1/1的奇塔",
         "CardId": 59,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "394": {
         "Name": "奇塔",
@@ -4725,7 +5511,9 @@ var Card_Data={
         "Effect": "入场：获得4张核心升级",
         "CardId": 102,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "395": {
         "Name": "赫卡特",
@@ -4737,7 +5525,9 @@ var Card_Data={
         "Effect": "嘲讽，护盾",
         "CardId": 144,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "396": {
         "Name": "卡尔特",
@@ -4749,7 +5539,9 @@ var Card_Data={
         "Effect": "吸附",
         "CardId": 101,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "397": {
         "Name": "帕尔西丝",
@@ -4761,7 +5553,9 @@ var Card_Data={
         "Effect": "己方精灵失去护盾后，获得2张核心升级",
         "CardId": 82,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "398": {
         "Name": "SRX",
@@ -4773,7 +5567,9 @@ var Card_Data={
         "Effect": "阵亡：获得2张导力能量",
         "CardId": 202,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "399": {
         "Name": "佩罗姆",
@@ -4785,7 +5581,9 @@ var Card_Data={
         "Effect": "护盾，战斗阶段中每召唤一个机械系精灵时，永久获得+4攻击值和护盾",
         "CardId": 1055,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "400": {
         "Name": "卡希尔",
@@ -4797,7 +5595,9 @@ var Card_Data={
         "Effect": "吸附，护盾，嘲讽",
         "CardId": 2126,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "401": {
         "Name": "卡尔玛",
@@ -4809,7 +5609,9 @@ var Card_Data={
         "Effect": "吸附，阵亡：召唤三只2/2的卡玛",
         "CardId": 2058,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "402": {
         "Name": "费约克",
@@ -4821,7 +5623,9 @@ var Card_Data={
         "Effect": "嘲讽，阵亡：获得2张能量聚集",
         "CardId": 1548,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "403": {
         "Name": "攻击型TOH",
@@ -4833,7 +5637,9 @@ var Card_Data={
         "Effect": "护盾，己方精灵失去护盾后永久获得+4/+4",
         "CardId": 2601,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "404": {
         "Name": "奥古斯特",
@@ -4845,7 +5651,9 @@ var Card_Data={
         "Effect": "入场：本局游戏内己方核心升级使机械系精灵额外获得+2/+2",
         "CardId": 2819,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "405": {
         "Name": "卡多奇",
@@ -4857,7 +5665,9 @@ var Card_Data={
         "Effect": "护盾；商店阶段结束时随机获得2张价格为1的商店法术牌",
         "CardId": 2989,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "406": {
         "Name": "鲁比豪克",
@@ -4869,7 +5679,9 @@ var Card_Data={
         "Effect": "吸附；使用商店法术牌时，若目标为己方精灵则使其额外获得+2/+2",
         "CardId": 2705,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "407": {
         "Name": "赛伯斯塔",
@@ -4881,7 +5693,9 @@ var Card_Data={
         "Effect": "护盾；从己方手牌中使用的核心升级对自身生效时，使己方同排机械系精灵生效2次核心升级的效果",
         "CardId": 2866,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "408": {
         "Name": "兰斯洛特",
@@ -4893,7 +5707,9 @@ var Card_Data={
         "Effect": "从己方手牌中使用核心升级时，使目标生效3次核心升级的效果",
         "CardId": 2736,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "409": {
         "Name": "幻境界王",
@@ -4905,7 +5721,9 @@ var Card_Data={
         "Effect": "每次核心升级对精灵生效时，获得+2/+2",
         "CardId": 3026,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "410": {
         "Name": "赫尔卡长老",
@@ -4917,7 +5735,9 @@ var Card_Data={
         "Effect": "本局游戏内的战斗阶段中每召唤一只机械系精灵时，永久获得+10/+10",
         "CardId": 4716,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "411": {
         "Name": "古代巨型机器人",
@@ -4929,7 +5749,9 @@ var Card_Data={
         "Effect": "攻击前获得护盾，若已存在护盾，则永久获得+10/+10",
         "CardId": 4714,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "412": {
         "Name": "马尔修斯",
@@ -4941,7 +5763,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，使己方同排机械系精灵各生效2次核心升级的效果；自身每有一个关键词，重复一次该效果",
         "CardId": 3393,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "413": {
         "Name": "奈落",
@@ -4953,7 +5777,9 @@ var Card_Data={
         "Effect": "己方其他龙系精灵发起攻击时，对随机2只对方精灵造成4点伤害",
         "CardId": 515,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "414": {
         "Name": "米奈",
@@ -4965,7 +5791,9 @@ var Card_Data={
         "Effect": "战斗开始时，若自身攻击值高于5则获得护盾",
         "CardId": 469,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "415": {
         "Name": "奈加恩",
@@ -4977,7 +5805,9 @@ var Card_Data={
         "Effect": "入场：随机使己方1只龙系精灵获得+2/+4",
         "CardId": 518,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "416": {
         "Name": "卡拉巨龙",
@@ -4989,7 +5819,9 @@ var Card_Data={
         "Effect": "出售自身时，额外获得4枚金币",
         "CardId": 626,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "417": {
         "Name": "贪食龙",
@@ -5001,7 +5833,9 @@ var Card_Data={
         "Effect": "攻击时获得+4/+4",
         "CardId": 577,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "418": {
         "Name": "乌鲁卡",
@@ -5013,7 +5847,9 @@ var Card_Data={
         "Effect": "战斗开始时，使己方最靠前的龙系精灵获得+4/+4和护盾",
         "CardId": 415,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "419": {
         "Name": "艾妮",
@@ -5025,7 +5861,9 @@ var Card_Data={
         "Effect": "攻击时使随机一只己方其他龙系精灵永久获得+4/+4",
         "CardId": 2458,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "420": {
         "Name": "铁牙",
@@ -5037,7 +5875,9 @@ var Card_Data={
         "Effect": "战斗开始时，使相邻龙系精灵获得+4/+8",
         "CardId": 2529,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "421": {
         "Name": "嘉古",
@@ -5049,7 +5889,9 @@ var Card_Data={
         "Effect": "入场，阵亡：获得2张金币卡",
         "CardId": 2446,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "422": {
         "Name": "仙女龙",
@@ -5061,7 +5903,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，随机获得2张商店法术牌",
         "CardId": 2973,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "423": {
         "Name": "泰古拉",
@@ -5073,7 +5917,9 @@ var Card_Data={
         "Effect": "商店阶段中每消耗3枚金币，获得+4/+4（距离触发：{0}）",
         "CardId": 1635,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "424": {
         "Name": "圣者炎龙",
@@ -5085,7 +5931,9 @@ var Card_Data={
         "Effect": "入场：己方龙系精灵数量达到3只时，招募2张龙系精灵牌",
         "CardId": 1567,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "425": {
         "Name": "哈肯萨",
@@ -5097,7 +5945,9 @@ var Card_Data={
         "Effect": "受到伤害后，使己方龙系精灵获得+4/+4",
         "CardId": 1989,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "426": {
         "Name": "魔龙·加洛斯格",
@@ -5109,7 +5959,9 @@ var Card_Data={
         "Effect": "护盾；攻击前，使己方精灵永久获得+4/+4，龙系额外获得+4/+4，拥有护盾效果额外获得+4/+4",
         "CardId": 3126,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "427": {
         "Name": "龙魂·塔克林",
@@ -5121,7 +5973,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，己方每有一只龙系精灵，获得+4/+4",
         "CardId": 2535,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "428": {
         "Name": "龙魂·塞维尔",
@@ -5133,7 +5987,9 @@ var Card_Data={
         "Effect": "商店阶段中每消耗5枚金币，使己方其他龙系精灵获得+2/+4（距离触发：{0}）",
         "CardId": 2547,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "429": {
         "Name": "龙魂·塔西亚",
@@ -5145,7 +6001,9 @@ var Card_Data={
         "Effect": "每次使用龙系精灵牌时，获得2枚金币，每次商店阶段最多获得15枚（本阶段剩余：{0}）",
         "CardId": 2543,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "430": {
         "Name": "帝龙圣尊",
@@ -5157,7 +6015,9 @@ var Card_Data={
         "Effect": "每消耗15枚金币，随机获得2张龙系精灵牌（距离触发：{0}）",
         "CardId": 2800,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "431": {
         "Name": "龙神·哈克萨斯",
@@ -5169,7 +6029,9 @@ var Card_Data={
         "Effect": "己方每次触发入场效果时，使己方所有龙系精灵获得+2/+4",
         "CardId": 2546,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "432": {
         "Name": "乔特鲁德",
@@ -5181,7 +6043,9 @@ var Card_Data={
         "Effect": "己方龙系精灵的战斗开始时触发的效果触发3次",
         "CardId": 3036,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "433": {
         "Name": "克多尔",
@@ -5193,7 +6057,9 @@ var Card_Data={
         "Effect": "战斗开始时，对对方前排精灵中生命值最高的精灵造成10点伤害",
         "CardId": 753,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "434": {
         "Name": "锌克",
@@ -5205,7 +6071,9 @@ var Card_Data={
         "Effect": "阵亡：使己方同排其他精灵获得+4/+4",
         "CardId": 4428,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "435": {
         "Name": "招财喵",
@@ -5217,7 +6085,9 @@ var Card_Data={
         "Effect": "入场：使己方每个系别的各一只精灵获得+4/+4",
         "CardId": 2162,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "436": {
         "Name": "柯莫尼",
@@ -5229,7 +6099,9 @@ var Card_Data={
         "Effect": "嘲讽；阵亡：对全场所有精灵造成2点伤害",
         "CardId": 3603,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "437": {
         "Name": "科纳什",
@@ -5241,7 +6113,9 @@ var Card_Data={
         "Effect": "阵亡：使随机4只己方精灵获得护盾",
         "CardId": 2961,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "438": {
         "Name": "艾斯菲亚",
@@ -5253,7 +6127,9 @@ var Card_Data={
         "Effect": "在手牌中时，每回合会随机变为1张不限等级的其他精灵牌的觉醒状态，同时在手牌中时不参与任何觉醒",
         "CardId": 79,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "439": {
         "Name": "财小爷",
@@ -5265,7 +6141,9 @@ var Card_Data={
         "Effect": "入场：使己方每个系别的各一只精灵获得+6/+6",
         "CardId": 3306,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "440": {
         "Name": "悲鸣神护",
@@ -5277,7 +6155,9 @@ var Card_Data={
         "Effect": "阵亡：对敌方对位精灵造成致死攻击溢出部分的伤害",
         "CardId": 3059,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "441": {
         "Name": "上古游侠",
@@ -5289,7 +6169,9 @@ var Card_Data={
         "Effect": "连击，攻击时移除攻击目标的嘲讽和护盾效果",
         "CardId": 2811,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "442": {
         "Name": "梦魇塔奇拉顿",
@@ -5301,7 +6183,9 @@ var Card_Data={
         "Effect": "攻击时触发2次己方位置最靠前的阵亡效果，自身的阵亡效果除外",
         "CardId": 4756,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "443": {
         "Name": "圣能·永恒",
@@ -5313,7 +6197,9 @@ var Card_Data={
         "Effect": "永久保留战斗阶段获得的属性和关键词效果",
         "CardId": 2884,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "444": {
         "Name": "财多多",
@@ -5325,7 +6211,9 @@ var Card_Data={
         "Effect": "入场：使己方每个系别的各一只精灵获得+8/+8",
         "CardId": 3314,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "445": {
         "Name": "皮神",
@@ -5337,7 +6225,9 @@ var Card_Data={
         "Effect": "自身在场时，己方入场效果触发3次",
         "CardId": 4731,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "446": {
         "Name": "堕落泰坦",
@@ -5349,7 +6239,9 @@ var Card_Data={
         "Effect": "自身在场时，己方阵亡效果额外触发2次",
         "CardId": 3532,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "447": {
         "Name": "玄元风神",
@@ -5361,7 +6253,9 @@ var Card_Data={
         "Effect": "使用法术牌时，使己方每个系别的各一只精灵获得+4/+4",
         "CardId": 2680,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "448": {
         "Name": "查梅洛尼达",
@@ -5373,7 +6267,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方精灵，下回合商店阶段开始时变形为该精灵的觉醒原始复制",
         "CardId": 4167,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "449": {
         "Name": "金榜灵童",
@@ -5385,7 +6281,9 @@ var Card_Data={
         "Effect": "入场：招募2张商店法术牌",
         "CardId": 3589,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "450": {
         "Name": "天火麒麟",
@@ -5397,7 +6295,9 @@ var Card_Data={
         "Effect": "免疫除攻击伤害之外的所有伤害；战斗阶段开始时从对方对位精灵的嘲讽，连击，护盾，强毒效果中吸取至多4个，每吸取一个永久获得+8/+8",
         "CardId": 3310,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "451": {
         "Name": "斯摩亚蒂斯",
@@ -5409,7 +6309,9 @@ var Card_Data={
         "Effect": "入场：随机获得2张等级5的精灵牌",
         "CardId": 3518,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "452": {
         "Name": "赛尔号机甲形态",
@@ -5421,7 +6323,9 @@ var Card_Data={
         "Effect": "被视为拥有所有系别，入场：己方每存在一种系别不同的精灵，在嘲讽、连击、护盾、强毒和+2/+2中选择1次",
         "CardId": 10001,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "453": {
         "Name": "哈德罗卡",
@@ -5433,7 +6337,9 @@ var Card_Data={
         "Effect": "强毒",
         "CardId": 1428,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "454": {
         "Name": "启明兽",
@@ -5445,7 +6351,9 @@ var Card_Data={
         "Effect": "如果上一场战斗失败，出售自身可获得10枚金币",
         "CardId": 1655,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "455": {
         "Name": "星光·艾欧丽娅",
@@ -5457,7 +6365,9 @@ var Card_Data={
         "Effect": "阵亡：消灭击败自身的精灵",
         "CardId": 4911,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "456": {
         "Name": "艾斯德诺",
@@ -5469,7 +6379,9 @@ var Card_Data={
         "Effect": "阵亡：下回合商店阶段开始时，随机获得2张上次战斗阶段的对手阵容中随机精灵的普通原始复制",
         "CardId": 3895,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "457": {
         "Name": "格里多格",
@@ -5481,7 +6393,9 @@ var Card_Data={
         "Effect": "生长：获得2枚金币",
         "CardId": 1556,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "458": {
         "Name": "幻草灵狮",
@@ -5493,7 +6407,9 @@ var Card_Data={
         "Effect": "入场：触发2次己方精灵所有生长效果",
         "CardId": 2618,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "459": {
         "Name": "春天使者",
@@ -5505,7 +6421,9 @@ var Card_Data={
         "Effect": "己方草系精灵的生长效果触发3次",
         "CardId": 2704,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "460": {
         "Name": "生灵之主·蒙娜丽莎",
@@ -5517,7 +6435,9 @@ var Card_Data={
         "Effect": "强毒；己方召唤草系精灵时，使其获得+8/+8同时自身永久获得+6/+6",
         "CardId": 2966,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "461": {
         "Name": "枫落殇·西叶",
@@ -5529,7 +6449,9 @@ var Card_Data={
         "Effect": "强毒；己方草系精灵触发生长效果时，使其永久获得+6/+6并在前2次触发时获得一张该精灵牌的原始复制（本阶段剩余：{0}）",
         "CardId": 4635,
         "Type": 1,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "462": {
         "Name": "卡米欧",
@@ -5541,7 +6463,9 @@ var Card_Data={
         "Effect": "阵亡：本局游戏内，商店刷新后使随机1只精灵获得+6/+6",
         "CardId": 2329,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "463": {
         "Name": "丽娜菲",
@@ -5553,7 +6477,9 @@ var Card_Data={
         "Effect": "入场，阵亡：本局游戏内，商店刷新后使随机1只精灵获得+16/+16",
         "CardId": 3942,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "464": {
         "Name": "利刃之主·鲁斯王",
@@ -5565,7 +6491,9 @@ var Card_Data={
         "Effect": "护盾，连击；攻击前使己方场上水系精灵永久获得+4/+4",
         "CardId": 2947,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "465": {
         "Name": "凯尔大帝",
@@ -5577,7 +6505,9 @@ var Card_Data={
         "Effect": "出售水系精灵时额外获得2枚金币，每次商店阶段最多获得6枚（本阶段剩余：{0}）",
         "CardId": 2548,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "466": {
         "Name": "浩渺之源·努恩",
@@ -5589,7 +6519,9 @@ var Card_Data={
         "Effect": "战斗开始时，根据自身属性值总和的20%，使己方随机3只精灵获得属性值提升并对对方随机3只精灵造成等量伤害",
         "CardId": 4239,
         "Type": 2,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "467": {
         "Name": "火爪雷德",
@@ -5601,7 +6533,9 @@ var Card_Data={
         "Effect": "嘲讽；阵亡：对场上除火系精灵外的所有精灵造成4点伤害",
         "CardId": 2720,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "468": {
         "Name": "焰魂·金斯特",
@@ -5613,7 +6547,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，己方火系精灵按位置顺序依次选择不重复的商店精灵牌获得其属性值，之后将其从商店移除",
         "CardId": 2863,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "469": {
         "Name": "布雷兹德",
@@ -5625,7 +6561,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，每有1只商店中的精灵被移除，自身永久获得+10/+10",
         "CardId": 2632,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "470": {
         "Name": "烈焰之主·炽焰金刚",
@@ -5637,7 +6575,9 @@ var Card_Data={
         "Effect": "己方火系精灵攻击和阵亡时，对随机2只对方精灵造成6点伤害，本场战斗每阵亡1只火系精灵造成的伤害提高2点（当前伤害：{0}）",
         "CardId": 2958,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "471": {
         "Name": "红莲之誓·安卡",
@@ -5649,7 +6589,9 @@ var Card_Data={
         "Effect": "攻击前在己方前排所有空位召唤随机等级3及以下觉醒状态的火系精灵（本阶段剩余：{0}）",
         "CardId": 4219,
         "Type": 3,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "472": {
         "Name": "圣能·能量",
@@ -5661,7 +6603,9 @@ var Card_Data={
         "Effect": "阵亡：对击败自身的精灵造成自身攻击值的伤害，若阵亡前自身处于电力充能状态，伤害提升为三倍",
         "CardId": 2859,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "473": {
         "Name": "霆流·希拉",
@@ -5673,7 +6617,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，若自身处于电力充能状态，随机获得2张电系精灵牌",
         "CardId": 4736,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "474": {
         "Name": "九霄雷影",
@@ -5685,7 +6631,9 @@ var Card_Data={
         "Effect": "入场：获得2张电力充能；击败对手时获得2张电力充能",
         "CardId": 2611,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "475": {
         "Name": "雷暴·利斯塔",
@@ -5697,7 +6645,9 @@ var Card_Data={
         "Effect": "电力充能对自身生效时，使己方电系精灵永久获得+4/+4",
         "CardId": 3097,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "476": {
         "Name": "深渊狱神·哈迪斯",
@@ -5709,7 +6659,9 @@ var Card_Data={
         "Effect": "战斗开始时，若自身处于电力充能状态，则获得护盾；攻击前对与目标相邻的对方精灵造成自身攻击值100%的伤害，若自身处于电力充能状态，伤害比例提升为150%",
         "CardId": 3141,
         "Type": 5,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "477": {
         "Name": "纳斯里",
@@ -5721,7 +6673,9 @@ var Card_Data={
         "Effect": "无法攻击；造成和受到的攻击伤害减半；受到攻击前使同列己方精灵永久获得+4/+4",
         "CardId": 2279,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "478": {
         "Name": "扎尔瑟隆",
@@ -5733,7 +6687,9 @@ var Card_Data={
         "Effect": "己方精灵受到攻击时，永久获得+2/+3；入场：选择1只己方地面系精灵并将其移除；阵亡：召唤2只被自身入场效果移除的精灵的原始复制",
         "CardId": 2729,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "479": {
         "Name": "斗魂·拉塞尔",
@@ -5745,7 +6701,9 @@ var Card_Data={
         "Effect": "己方拥有阵亡效果的精灵阵亡时，永久获得其属性值",
         "CardId": 2868,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "480": {
         "Name": "麦索瑞尔",
@@ -5757,7 +6715,9 @@ var Card_Data={
         "Effect": "无法攻击；己方无法攻击的地面系精灵受到攻击时，使己方所有地面系精灵获得+2/+2",
         "CardId": 2754,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "481": {
         "Name": "狂沙之主·萨特",
@@ -5769,7 +6729,9 @@ var Card_Data={
         "Effect": "攻击前，随机召唤2只拥有阵亡效果的精灵并使这些精灵立刻发起攻击",
         "CardId": 4354,
         "Type": 7,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "482": {
         "Name": "洛奇亚",
@@ -5781,7 +6743,9 @@ var Card_Data={
         "Effect": "己方等级5以下的飞行系精灵阵亡时，使己方星级最高的飞行系精灵获得其属性值",
         "CardId": 2321,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "483": {
         "Name": "神佑之翼·炽天使",
@@ -5793,7 +6757,9 @@ var Card_Data={
         "Effect": "商店结束阶段，己方每有1种不同等级的精灵，使己方所有精灵获得+2/+2，飞行系精灵额外获得+4/+4",
         "CardId": 3014,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "484": {
         "Name": "阿诺纳西斯",
@@ -5805,7 +6771,9 @@ var Card_Data={
         "Effect": "入场：刷新1次商店，刷新的精灵牌等级必定各不相同",
         "CardId": 3257,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "485": {
         "Name": "冥王·断空",
@@ -5817,7 +6785,9 @@ var Card_Data={
         "Effect": "攻击前己方每有1种不同等级的精灵永久获得+8/+8",
         "CardId": 2491,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "486": {
         "Name": "圣耀之光·黄金天马",
@@ -5829,7 +6799,9 @@ var Card_Data={
         "Effect": "攻击前，对随机1只对方精灵造成等同于自身攻击值的伤害；己方前排精灵阵亡时，若星级低于自身，则自身立刻发动1次攻击",
         "CardId": 2670,
         "Type": 4,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "487": {
         "Name": "源力·劫",
@@ -5841,7 +6813,9 @@ var Card_Data={
         "Effect": "每个商店阶段，对自身进行的首次吸附触发3次（本回合剩余：{0}）",
         "CardId": 3100,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "488": {
         "Name": "战争猎魔",
@@ -5853,7 +6827,9 @@ var Card_Data={
         "Effect": "阵亡：随机获得2张带有吸附效果的机械系精灵",
         "CardId": 3840,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "489": {
         "Name": "天阶机器人",
@@ -5865,7 +6841,9 @@ var Card_Data={
         "Effect": "每次使用商店法术牌时，对商店法术牌的目标机械系精灵吸附1只12/12的觉醒状态的友情机器人",
         "CardId": 4651,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "490": {
         "Name": "炼狱刃龙兽",
@@ -5877,7 +6855,9 @@ var Card_Data={
         "Effect": "护盾；每次使用商店法术牌时，使己方拥有护盾的精灵获得+10攻击值",
         "CardId": 3448,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "491": {
         "Name": "对神兵器肯扎特",
@@ -5889,7 +6869,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，己方精灵每被吸附过1次，使其获得+10/+10",
         "CardId": 4749,
         "Type": 6,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "492": {
         "Name": "月光之龙",
@@ -5901,7 +6883,9 @@ var Card_Data={
         "Effect": "商店阶段开始时，随机获得2张商店法术牌",
         "CardId": 2908,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "493": {
         "Name": "伽罗·八部天龙",
@@ -5913,7 +6897,9 @@ var Card_Data={
         "Effect": "战斗开始时，上次商店阶段每消耗2枚金币，使己方龙系精灵获得+2/+2",
         "CardId": 3117,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "494": {
         "Name": "太玄·九天圣龙",
@@ -5925,7 +6911,9 @@ var Card_Data={
         "Effect": "战斗开始时，使己方龙系精灵获得+2/+2，每次购买龙系精灵牌时升级效果（已升级：{0}）",
         "CardId": 3128,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "495": {
         "Name": "无上神龙",
@@ -5937,7 +6925,9 @@ var Card_Data={
         "Effect": "与自身相邻的龙系精灵永久保留战斗阶段获得的属性值和关键词效果",
         "CardId": 2768,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "496": {
         "Name": "万邪妖皇兰蒂斯",
@@ -5949,7 +6939,9 @@ var Card_Data={
         "Effect": "护盾；攻击前，若目标生命值低于自身攻击值，对其造成等同于自身攻击值的伤害同时自身获得连击（本阶段剩余：{0}）",
         "CardId": 3249,
         "Type": 15,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "497": {
         "Name": "米鲁",
@@ -5961,7 +6953,9 @@ var Card_Data={
         "Effect": "阵亡：使对方随机2只精灵获得冻伤状态",
         "CardId": 161,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "498": {
         "Name": "玄冰兽",
@@ -5973,7 +6967,9 @@ var Card_Data={
         "Effect": "攻击前，使攻击目标获得冻伤状态",
         "CardId": 51,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "499": {
         "Name": "托尼",
@@ -5985,7 +6981,9 @@ var Card_Data={
         "Effect": "战斗开始时寒潮层数+1，层数达到2时重置，重置后永久获得+4/+4（寒潮层数：{0}/2）",
         "CardId": 158,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "500": {
         "Name": "古雷亚",
@@ -5997,7 +6995,9 @@ var Card_Data={
         "Effect": "战斗开始时，使对方攻击值最高的2只精灵获得冻伤状态",
         "CardId": 324,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "501": {
         "Name": "克洛亚",
@@ -6009,7 +7009,9 @@ var Card_Data={
         "Effect": "攻击前，使己方随机1只冰系精灵的寒潮层数+2",
         "CardId": 118,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "502": {
         "Name": "查库拉",
@@ -6021,7 +7023,9 @@ var Card_Data={
         "Effect": "每次攻击时寒潮层数+1，层数达到2时重置，重置后获得+8/+8（寒潮层数：{0}/2）",
         "CardId": 477,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "503": {
         "Name": "菲尔洛",
@@ -6033,7 +7037,9 @@ var Card_Data={
         "Effect": "入场：选择一只己方冰系精灵，使其寒潮层数+4",
         "CardId": 1111,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "504": {
         "Name": "冰封雪灵",
@@ -6045,7 +7051,9 @@ var Card_Data={
         "Effect": "阵亡：使击败自身的对方精灵获得冰封状态",
         "CardId": 851,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "505": {
         "Name": "格多尔诺",
@@ -6057,7 +7065,9 @@ var Card_Data={
         "Effect": "攻击前若目标处于冻伤状态，永久获得+6/+6",
         "CardId": 514,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "506": {
         "Name": "符尔加登",
@@ -6069,7 +7079,9 @@ var Card_Data={
         "Effect": "己方相邻精灵攻击前寒潮层数+1，层数达到3时重置，重置后使相邻精灵永久获得+4/+4（寒潮层数：{0}/3）",
         "CardId": 638,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "507": {
         "Name": "法里埃德",
@@ -6081,7 +7093,9 @@ var Card_Data={
         "Effect": "己方精灵攻击处于冻伤或冰封的目标前，使对方随机2只不处于冻伤状态的精灵附加冻伤状态",
         "CardId": 2299,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "508": {
         "Name": "冰拳墨特",
@@ -6093,7 +7107,9 @@ var Card_Data={
         "Effect": "战斗开始时，使对方同列精灵获得冻伤状态",
         "CardId": 2725,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "509": {
         "Name": "希林顿",
@@ -6105,7 +7121,9 @@ var Card_Data={
         "Effect": "攻击前，若己方同排精灵均为冰系精灵，则使目标和相邻精灵获得冻伤状态",
         "CardId": 2031,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "510": {
         "Name": "艾伯特",
@@ -6117,7 +7135,9 @@ var Card_Data={
         "Effect": "入场：使己方精灵所有寒潮层数+2",
         "CardId": 1715,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "511": {
         "Name": "摩耶斯特",
@@ -6129,7 +7149,9 @@ var Card_Data={
         "Effect": "己方精灵受到攻击前寒潮层数+1，层数达到3时重置，重置后使相邻精灵永久获得+4/+4（寒潮层数：{0}/3）",
         "CardId": 2542,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "512": {
         "Name": "冰凰兽",
@@ -6141,7 +7163,9 @@ var Card_Data={
         "Effect": "攻击前，场上每存在1只处于冻伤状态的精灵，永久获得+6/+6，不存在处于冻伤状态的精灵时，使己方最靠前精灵的寒潮层数+4",
         "CardId": 2860,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "513": {
         "Name": "冥王·苍月",
@@ -6153,7 +7177,9 @@ var Card_Data={
         "Effect": "对方精灵的冻伤状态触发时，对所有对方精灵造成4点伤害，每次触发造成的伤害+2（当前伤害：{0}）",
         "CardId": 2505,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "514": {
         "Name": "雪色麒麟",
@@ -6165,7 +7191,9 @@ var Card_Data={
         "Effect": "对方精灵的冻伤状态触发伤害提高至30%，每次触发时使己方所有冰系精灵永久获得+6/+6",
         "CardId": 2707,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "515": {
         "Name": "艾尼维亚",
@@ -6177,7 +7205,9 @@ var Card_Data={
         "Effect": "攻击前移除对方所有冻伤状态，每移除1个使己方所有冰系精灵寒潮层数+2，同时永久获得+12/+12",
         "CardId": 2459,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "516": {
         "Name": "灭世战魂",
@@ -6189,7 +7219,9 @@ var Card_Data={
         "Effect": "护盾；自身攻击前永久获得+10/+10；自身攻击前寒潮层数+1，层数达到2时重置，重置后对当前攻击目标造成自身攻击值x2的伤害（寒潮层数：{0}/2）",
         "CardId": 2568,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "517": {
         "Name": "风凌雪",
@@ -6201,7 +7233,9 @@ var Card_Data={
         "Effect": "己方精灵的寒潮层数结算触发时触发3次",
         "CardId": 3533,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "518": {
         "Name": "极寒魔兽",
@@ -6213,7 +7247,9 @@ var Card_Data={
         "Effect": "嘲讽；受到攻击后使攻击自身的对方精灵获得冻伤状态，自身永久获得+10/+10，同时使己方冰系精灵永久获得+4/+4",
         "CardId": 3926,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "519": {
         "Name": "极度冰凌·阿克希亚",
@@ -6225,7 +7261,9 @@ var Card_Data={
         "Effect": "对方精灵的冻伤状态触发后，使其获得冰封状态，同时自身永久获得+20/+20",
         "CardId": 4942,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "520": {
         "Name": "柯尔德",
@@ -6237,7 +7275,9 @@ var Card_Data={
         "Effect": "己方每有1只精灵的寒潮层数增加，永久获得+3/+3；己方冰系精灵被击败时寒潮层数+1，层数达到8时重置，重置后自身属性值提高30%（寒潮层数：{0}/8）",
         "CardId": 2844,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "521": {
         "Name": "苍穹之望·艾希丝",
@@ -6249,7 +7289,9 @@ var Card_Data={
         "Effect": "己方精灵寒潮层数重置时，使对方随机2只精灵获得冻伤效果；战斗开始时，己方所有冰系精灵的寒潮层数+4",
         "CardId": 4068,
         "Type": 9,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "522": {
         "Name": "金笔书圣",
@@ -6261,7 +7303,9 @@ var Card_Data={
         "Effect": "入场：招募1只己方场上精灵数量最多的系别的精灵",
         "CardId": 3209,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "523": {
         "Name": "无上剑神·鲁伊斯",
@@ -6273,7 +7317,9 @@ var Card_Data={
         "Effect": "攻击后，有50%概率继续发起1次攻击",
         "CardId": 3764,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "524": {
         "Name": "神王宙斯",
@@ -6285,7 +7331,9 @@ var Card_Data={
         "Effect": "被视为所有系别；法术牌指定自身为目标时，生效2次系别全明星的效果",
         "CardId": 2313,
         "Type": 999,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 0
     },
     "525": {
         "Name": "祖拉",
@@ -6297,7 +7345,9 @@ var Card_Data={
         "Effect": "具现：获得1张念力爆发",
         "CardId": 196,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "526": {
         "Name": "祖洛",
@@ -6309,7 +7359,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，自身永久获得+2/+2",
         "CardId": 594,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "527": {
         "Name": "伊娅丝",
@@ -6321,7 +7373,9 @@ var Card_Data={
         "Effect": "具现：获得1张意志壁垒",
         "CardId": 234,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "528": {
         "Name": "阿尔比零",
@@ -6333,7 +7387,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，使自身下一场战斗首次受到的攻击伤害降低6点，最低降至1点（本阶段剩余：{0}）",
         "CardId": 500,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "529": {
         "Name": "艾迪希洛",
@@ -6345,7 +7401,9 @@ var Card_Data={
         "Effect": "具现：获得1张异能超载",
         "CardId": 140,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "530": {
         "Name": "艾尔伊洛",
@@ -6357,7 +7415,9 @@ var Card_Data={
         "Effect": "具现：获得1张潜能激发",
         "CardId": 297,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "531": {
         "Name": "墨杜萨",
@@ -6369,7 +7429,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，招募2张等级不高于3的具现法术（本阶段剩余：{0}）",
         "CardId": 587,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "532": {
         "Name": "奈尼芬多",
@@ -6381,7 +7443,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，自身永久获得+4/+4，并使所有相邻己方精灵永久获得+2/+2（本阶段剩余：{0}）",
         "CardId": 264,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "533": {
         "Name": "萨菲罗",
@@ -6393,7 +7457,9 @@ var Card_Data={
         "Effect": "具现：获得1张心灵共振",
         "CardId": 1081,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "534": {
         "Name": "艾隆尼斯",
@@ -6405,7 +7471,9 @@ var Card_Data={
         "Effect": "从手牌放置到场上时，获得1张双重具现；使用真实具现或双重具现后，自身永久获得+8/+8",
         "CardId": 1162,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "535": {
         "Name": "克米蒂亚",
@@ -6417,7 +7485,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，使己方所有超能系精灵永久获得+2/+2（本阶段剩余：{0}）",
         "CardId": 1878,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "536": {
         "Name": "时空之零",
@@ -6429,7 +7499,9 @@ var Card_Data={
         "Effect": "具现：获得1张记忆回响；使用记忆回响后，自身永久获得+8/+8",
         "CardId": 1279,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "537": {
         "Name": "卡德玛斯特",
@@ -6441,7 +7513,9 @@ var Card_Data={
         "Effect": "从手牌放置到场上时，获得1张灵能呼唤；使用灵能呼唤后，获得等同于招募精灵等级两倍的属性值",
         "CardId": 2351,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "538": {
         "Name": "时钟试炼官·宙",
@@ -6453,7 +7527,9 @@ var Card_Data={
         "Effect": "具现：获得1张精神屏障；己方精灵获得护盾时，使己方所有超能系精灵获得+4/+4",
         "CardId": 4251,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "539": {
         "Name": "魔钰",
@@ -6465,7 +7541,9 @@ var Card_Data={
         "Effect": "每个商店阶段首次购买超能系精灵后，本局游戏内具现法术额外使本次法术生效的精灵获得+2/+2",
         "CardId": 3567,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "540": {
         "Name": "梦魔·狄修卡",
@@ -6477,7 +7555,9 @@ var Card_Data={
         "Effect": "商店阶段指定己方精灵的具现法术效果会同时作用于随机1只与该精灵相邻的精灵（本阶段剩余：{0}）；法术牌指定自身为目标时，招募2张可以指定精灵目标的具现法术（本阶段剩余：{1}）",
         "CardId": 3113,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "541": {
         "Name": "梦·赫尔墨斯",
@@ -6489,7 +7569,9 @@ var Card_Data={
         "Effect": "法术牌指定自身为目标时，使自身下一场战斗额外进行2次攻击（本阶段剩余：{0}）",
         "CardId": 3420,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "542": {
         "Name": "梅林",
@@ -6501,7 +7583,9 @@ var Card_Data={
         "Effect": "使用指定目标的具现法术时，获得该法术的2张复制（本阶段剩余：{0}）",
         "CardId": 4509,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "543": {
         "Name": "月之女神狄安娜",
@@ -6513,7 +7597,9 @@ var Card_Data={
         "Effect": "每次使用具现法术时，使该法术连续使用3次",
         "CardId": 3499,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "544": {
         "Name": "海瑟薇",
@@ -6525,7 +7611,9 @@ var Card_Data={
         "Effect": "每次使用具现法术时，使己方所有超能系精灵获得+4/+4",
         "CardId": 3211,
         "Type": 10,
-        "Kind": "精灵牌"
+        "Kind": "精灵牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "545": {
         "Name": "金币卡",
@@ -6537,7 +7625,9 @@ var Card_Data={
         "Effect": "获得1枚金币",
         "CardId": 20001,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "546": {
         "Name": "登场戏法",
@@ -6549,7 +7639,9 @@ var Card_Data={
         "Effect": "随机获得1张商店中的卡牌",
         "CardId": 20002,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "547": {
         "Name": "首发新人",
@@ -6561,7 +7653,9 @@ var Card_Data={
         "Effect": "招募一只等级1的精灵",
         "CardId": 20003,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "548": {
         "Name": "罗开经济学",
@@ -6573,7 +7667,9 @@ var Card_Data={
         "Effect": "下回合额外获得2枚金币",
         "CardId": 20004,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "549": {
         "Name": "万能术法",
@@ -6585,7 +7681,9 @@ var Card_Data={
         "Effect": "这张法术在手牌中时，每回合会随机变为一张其他法术牌",
         "CardId": 20005,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "550": {
         "Name": "电力充能",
@@ -6597,7 +7695,9 @@ var Card_Data={
         "Effect": "直到战斗阶段结束，使己方电系精灵获得+1/+1，每使用一次效果永久+1/+1",
         "CardId": 20006,
         "Type": 5,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "551": {
         "Name": "持续养成",
@@ -6609,7 +7709,9 @@ var Card_Data={
         "Effect": "随机使一只精灵获得+1/+1，重复5次",
         "CardId": 20007,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "552": {
         "Name": "物资补给",
@@ -6621,7 +7723,9 @@ var Card_Data={
         "Effect": "使商店的精灵在本局游戏中获得+2/+2",
         "CardId": 20008,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "553": {
         "Name": "系别全明星",
@@ -6633,7 +7737,9 @@ var Card_Data={
         "Effect": "使己方每个系别的各一只精灵获得+3/+3",
         "CardId": 20009,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "554": {
         "Name": "星光觉醒",
@@ -6645,7 +7751,9 @@ var Card_Data={
         "Effect": "随机使商店中的一只精灵变为觉醒的原始状态",
         "CardId": 20010,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "555": {
         "Name": "法术风暴",
@@ -6657,7 +7765,9 @@ var Card_Data={
         "Effect": "刷新商店，使刷新的卡牌全部变为法术牌",
         "CardId": 20011,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "556": {
         "Name": "逝者巨樽",
@@ -6669,7 +7779,9 @@ var Card_Data={
         "Effect": "招募一只带有阵亡效果的精灵",
         "CardId": 20012,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "557": {
         "Name": "永恒精华",
@@ -6681,7 +7793,9 @@ var Card_Data={
         "Effect": "招募一只带有入场效果的精灵",
         "CardId": 20013,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "558": {
         "Name": "神秘力量",
@@ -6693,7 +7807,9 @@ var Card_Data={
         "Effect": "选择一只己方精灵，将其属性值变为25/25",
         "CardId": 20014,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "559": {
         "Name": "空气动力学",
@@ -6705,7 +7821,9 @@ var Card_Data={
         "Effect": "选择一只己方飞行系精灵，使其获得连击效果，若已存在连击效果则下回合结束前获得护盾效果",
         "CardId": 20015,
         "Type": 4,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "560": {
         "Name": "核心升级",
@@ -6717,7 +7835,9 @@ var Card_Data={
         "Effect": "选择一只己方机械系精灵，使其获得+1/+1",
         "CardId": 20016,
         "Type": 6,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "561": {
         "Name": "重新组装",
@@ -6729,7 +7849,9 @@ var Card_Data={
         "Effect": "选择一只机械系精灵，使其生效2次核心升级的效果后，将与其相邻的机械系精灵的核心升级效果转移到该精灵上",
         "CardId": 20017,
         "Type": 6,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "562": {
         "Name": "血焰能量",
@@ -6741,7 +7863,9 @@ var Card_Data={
         "Effect": "选择一只己方场上精灵将其移除，获得1枚金币后使随机一只己方场上精灵获得其属性值",
         "CardId": 20018,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "563": {
         "Name": "额外机会",
@@ -6753,7 +7877,9 @@ var Card_Data={
         "Effect": "获得2次免费的刷新",
         "CardId": 20019,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "564": {
         "Name": "紧急增援",
@@ -6765,7 +7891,9 @@ var Card_Data={
         "Effect": "选择一只己方精灵，刷新商店且刷出的卡牌全部为该系别的精灵牌",
         "CardId": 20020,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "565": {
         "Name": "觉醒奖励",
@@ -6777,7 +7905,9 @@ var Card_Data={
         "Effect": "招募一张等级2的精灵牌",
         "CardId": 20021,
         "Type": 0,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 0
     },
     "566": {
         "Name": "觉醒奖励",
@@ -6789,7 +7919,9 @@ var Card_Data={
         "Effect": "招募一张等级3的精灵牌",
         "CardId": 20021,
         "Type": 0,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 0
     },
     "567": {
         "Name": "觉醒奖励",
@@ -6801,7 +7933,9 @@ var Card_Data={
         "Effect": "招募一张等级4的精灵牌",
         "CardId": 20021,
         "Type": 0,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 0
     },
     "568": {
         "Name": "觉醒奖励",
@@ -6813,7 +7947,9 @@ var Card_Data={
         "Effect": "招募一张等级5的精灵牌",
         "CardId": 20021,
         "Type": 0,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 0
     },
     "569": {
         "Name": "觉醒奖励",
@@ -6825,7 +7961,9 @@ var Card_Data={
         "Effect": "招募一张等级6的精灵牌",
         "CardId": 20021,
         "Type": 0,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 0
     },
     "570": {
         "Name": "坚定防御",
@@ -6837,7 +7975,9 @@ var Card_Data={
         "Effect": "选择一只己方精灵，使其获得嘲讽和+8/+8",
         "CardId": 20026,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "571": {
         "Name": "未来投资",
@@ -6849,7 +7989,9 @@ var Card_Data={
         "Effect": "使金币上限提高1枚",
         "CardId": 20027,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "572": {
         "Name": "胜利宣言",
@@ -6861,7 +8003,9 @@ var Card_Data={
         "Effect": "使用后，如果在下一场战斗中获胜，获得3枚金币；如果平局，获得1枚",
         "CardId": 20028,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "573": {
         "Name": "王者召唤",
@@ -6873,7 +8017,9 @@ var Card_Data={
         "Effect": "招募一只精灵，其系别为己方场上精灵数量最多的系别",
         "CardId": 20029,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "574": {
         "Name": "灵活改造",
@@ -6885,7 +8031,9 @@ var Card_Data={
         "Effect": "选择一只己方精灵，使其获得+2/+2和嘲讽；如果该精灵已经拥有嘲讽，则将嘲讽移除",
         "CardId": 20030,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "575": {
         "Name": "寄生种子",
@@ -6897,7 +8045,9 @@ var Card_Data={
         "Effect": "选择一只己方精灵，使其获得不可移除的【寄生】，无法选择已经拥有【寄生】的精灵",
         "CardId": 20031,
         "Type": 999,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 0
     },
     "576": {
         "Name": "绝对买断",
@@ -6909,7 +8059,9 @@ var Card_Data={
         "Effect": "立刻获得当前商店中所有的牌",
         "CardId": 20032,
         "Type": 999,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 0
     },
     "577": {
         "Name": "导力能量",
@@ -6921,7 +8073,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其获得+4攻击值",
         "CardId": 20033,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "578": {
         "Name": "四方财源",
@@ -6933,7 +8087,9 @@ var Card_Data={
         "Effect": "随机使己方4只精灵获得+1/+2",
         "CardId": 20034,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "579": {
         "Name": "海洋之心",
@@ -6945,7 +8101,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，获得相同属性随机1张精灵牌",
         "CardId": 20035,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "580": {
         "Name": "能量聚集",
@@ -6957,7 +8115,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其获得+4/+8",
         "CardId": 20036,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "581": {
         "Name": "龙神气魄",
@@ -6969,7 +8129,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使所有该属性的精灵获得+3/+3",
         "CardId": 20037,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "582": {
         "Name": "龙腾水跃",
@@ -6981,7 +8143,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使商店中该属性的精灵在本局游戏中获得+3/+3",
         "CardId": 20038,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "583": {
         "Name": "机魂之力",
@@ -6993,7 +8157,9 @@ var Card_Data={
         "Effect": "使己方所有拥有护盾效果的精灵获得+8攻击值",
         "CardId": 20039,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "584": {
         "Name": "星光祝福",
@@ -7005,7 +8171,9 @@ var Card_Data={
         "Effect": "选择1只等级4及以下的精灵，将其变为觉醒状态",
         "CardId": 20040,
         "Type": 0,
-        "Kind": "法术牌"
+        "Kind": "法术牌",
+        "IsUse": 1,
+        "Display": 1
     },
     "585": {
         "Name": "念力强化",
@@ -7017,7 +8185,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其下一场战斗结束前获得+2攻击",
         "CardId": 20041,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "586": {
         "Name": "念力爆发",
@@ -7029,7 +8199,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其下一场战斗结束前获得+4攻击",
         "CardId": 20042,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "587": {
         "Name": "坚韧意志",
@@ -7041,7 +8213,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其直到下一场战斗结束前获得+1/+2与嘲讽",
         "CardId": 20043,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "588": {
         "Name": "意志壁垒",
@@ -7053,7 +8227,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其直到下一场战斗结束前获得+2/+4与嘲讽",
         "CardId": 20044,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "589": {
         "Name": "异能增幅",
@@ -7065,7 +8241,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其下一场战斗结束前获得+1/+1；异能增幅或异能超载每使用5次效果永久+1/+1（距离升级：{0}）",
         "CardId": 20045,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "590": {
         "Name": "异能超载",
@@ -7077,7 +8255,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其下一场战斗结束前获得+2/+2；异能增幅或异能超载每使用5次效果永久+1/+1（距离升级：{0}）",
         "CardId": 20046,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "591": {
         "Name": "潜能觉醒",
@@ -7089,7 +8269,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其获得+2/+2；若目标为超能系，再使其下一场战斗结束前获得连击",
         "CardId": 20047,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "592": {
         "Name": "潜能激发",
@@ -7101,7 +8283,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其获得+4/+4；若目标为超能系，再使其下一场战斗结束前获得连击",
         "CardId": 20048,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "593": {
         "Name": "精神屏障",
@@ -7113,7 +8297,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使其下一场战斗结束前获得护盾",
         "CardId": 20049,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "594": {
         "Name": "心灵链接",
@@ -7125,7 +8311,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使该精灵及其相邻精灵下一场战斗结束前获得+2/+2",
         "CardId": 20050,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "595": {
         "Name": "心灵共振",
@@ -7137,7 +8325,9 @@ var Card_Data={
         "Effect": "选择1只己方精灵，使该精灵及其相邻精灵下一场战斗结束前获得+4/+4",
         "CardId": 20051,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "596": {
         "Name": "真实具现",
@@ -7149,7 +8339,9 @@ var Card_Data={
         "Effect": "招募1张等级4以下的具现法术",
         "CardId": 20052,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "597": {
         "Name": "双重具现",
@@ -7161,7 +8353,9 @@ var Card_Data={
         "Effect": "招募2张等级4以下的具现法术",
         "CardId": 20053,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "598": {
         "Name": "灵能呼唤",
@@ -7173,7 +8367,9 @@ var Card_Data={
         "Effect": "招募1只不高于当前商店等级、且至多为4级的超能系精灵",
         "CardId": 20054,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "599": {
         "Name": "记忆回响",
@@ -7185,7 +8381,9 @@ var Card_Data={
         "Effect": "从本次商店阶段使用过的具现法术中招募1张",
         "CardId": 20055,
         "Type": 10,
-        "Kind": "衍生法术"
+        "Kind": "衍生法术",
+        "IsUse": 1,
+        "Display": 1
     },
     "600": {
         "Name": "依卡莱恩",
@@ -7197,7 +8395,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 85,
         "Type": 1,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "601": {
         "Name": "果冻鸭",
@@ -7209,7 +8409,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 74,
         "Type": 2,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "602": {
         "Name": "克迪",
@@ -7221,7 +8423,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 854,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "603": {
         "Name": "贝尼",
@@ -7233,7 +8437,9 @@ var Card_Data={
         "Effect": "嘲讽",
         "CardId": 2359,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "604": {
         "Name": "卡玛",
@@ -7245,7 +8451,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 2057,
         "Type": 6,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "605": {
         "Name": "火炎贝",
@@ -7257,7 +8465,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 38,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "606": {
         "Name": "炽凰·朱雀",
@@ -7269,7 +8479,9 @@ var Card_Data={
         "Effect": "己方火系精灵攻击和阵亡时，对随机1只对方精灵造成5点伤害，每阵亡1只火系精灵造成的伤害提高3点",
         "CardId": 2676,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "607": {
         "Name": "NoNo",
@@ -7281,7 +8493,9 @@ var Card_Data={
         "Effect": "强毒；被视为拥有所有系别",
         "CardId": 10002,
         "Type": 999,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "608": {
         "Name": "青龙分身",
@@ -7293,7 +8507,9 @@ var Card_Data={
         "Effect": "嘲讽，阵亡：随机获得1张精灵牌",
         "CardId": 2545,
         "Type": 2,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "609": {
         "Name": "白虎分身",
@@ -7305,7 +8521,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，使己方场上所有精灵获得+2/+2",
         "CardId": 2581,
         "Type": 5,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "610": {
         "Name": "朱雀分身",
@@ -7317,7 +8535,9 @@ var Card_Data={
         "Effect": "己方精灵攻击和阵亡时，对随机1只对方精灵造成2点伤害",
         "CardId": 2676,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "611": {
         "Name": "玄武分身",
@@ -7329,7 +8549,9 @@ var Card_Data={
         "Effect": "无法攻击，阵亡：随机触发除自身和北冥·玄武同名卡外己方2个阵亡效果",
         "CardId": 3010,
         "Type": 7,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "612": {
         "Name": "龙蛋",
@@ -7341,7 +8563,9 @@ var Card_Data={
         "Effect": "无法攻击；无法出售；无法成为技能和卡牌的目标",
         "CardId": 10003,
         "Type": 15,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "613": {
         "Name": "索兰特",
@@ -7353,7 +8577,9 @@ var Card_Data={
         "Effect": "护盾，强毒；无法成为技能和卡牌的目标",
         "CardId": 1328,
         "Type": 15,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "614": {
         "Name": "索西斯",
@@ -7365,7 +8591,9 @@ var Card_Data={
         "Effect": "连击、护盾、强毒；被视为所有系别；无法成为技能和卡牌的目标",
         "CardId": 2822,
         "Type": 15,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "615": {
         "Name": "黄金圣龙",
@@ -7377,7 +8605,9 @@ var Card_Data={
         "Effect": "商店开始阶段，使己方额外获得3枚金币；无法成为技能和卡牌的目标",
         "CardId": 2199,
         "Type": 15,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "616": {
         "Name": "炽凰之源",
@@ -7389,7 +8619,9 @@ var Card_Data={
         "Effect": "无法攻击；己方火系精灵攻击前增加1层炽凰印记，达到6层时对所有对方精灵造成本局游戏己方阵亡火系精灵数量的伤害，之后移除自身并召唤原始状态的炽凰·朱雀（当前印记：{0}）",
         "CardId": 10004,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "617": {
         "Name": "友情机器人",
@@ -7401,7 +8633,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 4727,
         "Type": 6,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "618": {
         "Name": "依卡莱恩",
@@ -7413,7 +8647,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 85,
         "Type": 1,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "619": {
         "Name": "果冻鸭",
@@ -7425,7 +8661,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 74,
         "Type": 2,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "620": {
         "Name": "克迪",
@@ -7437,7 +8675,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 854,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "621": {
         "Name": "贝尼",
@@ -7449,7 +8689,9 @@ var Card_Data={
         "Effect": "嘲讽",
         "CardId": 2359,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "622": {
         "Name": "卡玛",
@@ -7461,7 +8703,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 2057,
         "Type": 6,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "623": {
         "Name": "火炎贝",
@@ -7473,7 +8717,9 @@ var Card_Data={
         "Effect": "",
         "CardId": 38,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "624": {
         "Name": "炽凰·朱雀",
@@ -7485,7 +8731,9 @@ var Card_Data={
         "Effect": "己方火系精灵攻击和阵亡时，对随机2只对方精灵造成10点伤害，触发2次，每阵亡1只火系精灵造成的伤害提高6点",
         "CardId": 2676,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "625": {
         "Name": "NoNo",
@@ -7497,7 +8745,9 @@ var Card_Data={
         "Effect": "强毒；被视为拥有所有系别",
         "CardId": 10002,
         "Type": 999,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "626": {
         "Name": "青龙分身",
@@ -7509,7 +8759,9 @@ var Card_Data={
         "Effect": "嘲讽；阵亡：随机获得2张水属性精灵牌",
         "CardId": 2545,
         "Type": 2,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "627": {
         "Name": "白虎分身",
@@ -7521,7 +8773,9 @@ var Card_Data={
         "Effect": "商店阶段结束时，使己方场上所有电系精灵获得+4/+4",
         "CardId": 2581,
         "Type": 5,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "628": {
         "Name": "朱雀分身",
@@ -7533,7 +8787,9 @@ var Card_Data={
         "Effect": "己方火系精灵发起攻击和阵亡时，对随机对方精灵造成6点伤害",
         "CardId": 2676,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "629": {
         "Name": "玄武分身",
@@ -7545,7 +8801,9 @@ var Card_Data={
         "Effect": "阵亡：随机触发除自身和北冥·玄武同名卡外己方4个阵亡效果",
         "CardId": 3010,
         "Type": 7,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "630": {
         "Name": "龙蛋",
@@ -7557,7 +8815,9 @@ var Card_Data={
         "Effect": "无法攻击；无法出售；无法成为技能和卡牌的目标",
         "CardId": 10003,
         "Type": 15,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "631": {
         "Name": "索兰特",
@@ -7569,7 +8829,9 @@ var Card_Data={
         "Effect": "护盾，强毒；无法成为技能和卡牌的目标",
         "CardId": 1328,
         "Type": 15,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "632": {
         "Name": "索西斯",
@@ -7581,7 +8843,9 @@ var Card_Data={
         "Effect": "连击、护盾、强毒；无法成为技能和卡牌的目标",
         "CardId": 2822,
         "Type": 15,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "633": {
         "Name": "黄金圣龙",
@@ -7593,7 +8857,9 @@ var Card_Data={
         "Effect": "商店开始阶段，使己方额外获得3枚金币；无法成为技能和卡牌的目标",
         "CardId": 2199,
         "Type": 15,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "634": {
         "Name": "炽凰之源",
@@ -7605,7 +8871,9 @@ var Card_Data={
         "Effect": "无法攻击；己方火系精灵攻击前增加1层炽凰印记，达到3层时对所有对方精灵造成本局游戏己方阵亡火系精灵数量x2的伤害，之后移除自身并召唤觉醒状态炽凰·朱雀（当前印记：{0}）",
         "CardId": 10004,
         "Type": 3,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     },
     "635": {
         "Name": "友情机器人",
@@ -7617,6 +8885,8 @@ var Card_Data={
         "Effect": "",
         "CardId": 4727,
         "Type": 6,
-        "Kind": "衍生精灵"
+        "Kind": "衍生精灵",
+        "IsUse": 1,
+        "Display": 0
     }
 }
