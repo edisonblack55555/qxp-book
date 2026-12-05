@@ -31,6 +31,10 @@ var Type_Data={
         "Name_cn": "冰",
         "Name": "ice"
     },
+    "10": {
+        "Name_cn": "超能",
+        "Name": "psychic"
+    },
     "15": {
         "Name_cn": "龙",
         "Name": "dragon"
